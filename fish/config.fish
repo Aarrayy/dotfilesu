@@ -4,6 +4,9 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
 end
 
+function fish_greeting
+end
+
 set -gx _JAVA_AWT_WM_NONREPARENTING 1
 set -x --universal MESA_SHADER_CACHE_MAX_SIZE '12G'
 alias cat='bat'
@@ -32,3 +35,7 @@ alias whichpackage='pacman -Qo'
 alias auracheck='aura -Syu && aura -Akaxu'
 alias ff='fzf_file_search'
 set -U EDITOR subl
+# bun
+set --export BUN_INSTALL "$HOME/.bun"
+set --export PATH $BUN_INSTALL/bin $PATH
+starship init fish | source
