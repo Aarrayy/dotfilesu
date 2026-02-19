@@ -6,7 +6,7 @@
 # Example: ./cpu_avg_power.sh 10 1
 
 SENSOR="fam15h_power"
-DURATION=${1:-10}
+DURATION=${1:-20}
 INTERVAL=${2:-1}
 
 # Locate hwmon path
