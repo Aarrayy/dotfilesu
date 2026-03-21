@@ -2,9 +2,6 @@
 live_config_reload = true
 import = ["~/.config/alacritty/colors.toml", "~/.config/alacritty/fonts.toml"]
 
-[cursor]
-unfocused_hollow = false
-
 [cursor.style]
 blinking = "On"
 shape = "Block"
