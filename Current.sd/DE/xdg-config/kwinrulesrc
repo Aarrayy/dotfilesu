@@ -1,0 +1,36 @@
+[0cbd1579-9e17-4d2b-b1a6-356c8047eb4e]
+Description=Window settings for firefox
+blockcompositingrule=2
+tearing=false
+tearingrule=2
+title=Marvel Rivals on GeForce NOW — Original profile — Mozilla Firefox
+titlematch=1
+types=1
+wmclass=firefox
+wmclassmatch=1
+
+[687983dc-51c0-46e8-8884-1fdab053d762]
+Description=Window settings for steam_app_2357570
+blockcompositing=true
+blockcompositingrule=2
+tearingrule=2
+title=Overwatch
+types=1
+wmclass=\ssteam_app_2357570
+wmclasscomplete=true
+wmclassmatch=1
+
+[General]
+count=3
+rules=0cbd1579-9e17-4d2b-b1a6-356c8047eb4e,687983dc-51c0-46e8-8884-1fdab053d762,fdbdfeed-1132-4a28-886e-24eed2f01f81
+
+[fdbdfeed-1132-4a28-886e-24eed2f01f81]
+Description=Window settings for google-chrome
+blockcompositing=true
+blockcompositingrule=2
+tearingrule=2
+title=Inicia sesión en Digevo GFN - Google Chrome
+types=1
+wmclass=chrome google-chrome
+wmclasscomplete=true
+wmclassmatch=1
