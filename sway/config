@@ -1,4 +1,4 @@
-# Default config for sway
+exec /usr/lib/pam_kwallet_init
 #
 # Copy this to ~/.config/sway/config and edit it to your liking.
 #
@@ -14,7 +14,7 @@ set $down j
 set $up k
 set $right l
 # Your preferred terminal emulator
-set $term alacritty
+set $term foot
 # Your preferred application launcher
 # Note: pass the final command to swaymsg so that the resulting window can be opened
 # on the original workspace that the command was run on.
@@ -57,7 +57,7 @@ input "9610:39:SINOWEALTH_Wired_Gaming_Mouse" {
 input "type:keyboard" {
 	xkb_layout latam
     xkb_numlock enabled
-    repeat_delay 200
+    repeat_delay 350
     repeat_rate 100
 
 }
@@ -205,8 +205,7 @@ mode "resize" {
 
 # Grimshot
 
-bindsym Print exec grim -g "$(slurp -b '#2E2A1E55' -c '#fb751bff')" -t ppm - | satty -f -
-bindsym Shift+Print exec hyprshot -z -m region
+bindsym Print exec flameshot gui
 
 # Thunar
 bindsym $mod+e exec thunar
@@ -219,11 +218,11 @@ bindsym $mod+o exec killall -SIGUSR2 waybar
 
 #bindsym Scroll_Lock exec ~/.config/sway/scripts/screentoggle.sh
 bindsym Scroll_Lock exec systemctl suspend
-bindsym Pause exec audiofix
-bindsym $mod+Pause exec usb3-reset
 #bindsym XF86AudioStop exec sudo cpupower frequency-set -g schedutil
 #bindsym XF86AudioNext exec sudo cpupower frequency-set -g performance
 #bindsym XF86AudioPrev exec sudo cpupower frequency-set -g powersave
+bindsym $mod+Insert exec wlr-randr --output HDMI-A-1 --mode 1440x900
+bindsym $mod+Home exec wlr-randr --output HDMI-A-1 --mode 1920x1080
 
 # Mute volume
 bindsym XF86AudioMute exec qs -c noctalia-shell ipc call volume muteOutput
@@ -315,12 +314,12 @@ for_window [shell="xdg_shell"] title_format "%title (%app_id)"
 for_window [shell="x_wayland"] title_format "%class - %title"
 
 
-assign [class="idea"]                   1
-assign [app_id="google-chrome"]   2
-assign [class="Spotify"]                3
-assign [app_id="org.telegram.desktop"]  3
-assign [class="Steam"]                  4
-assign [class="discord"]                4
+#assign [class="idea"]                   1
+#assign [app_id="google-chrome"]   2
+#assign [class="Spotify"]                3
+#assign [app_id="org.telegram.desktop"]  3
+#assign [class="Steam"]                  4
+#assign [class="discord"]                4
 
 bindsym Control_R exec xdotool keydown Control_R
 bindsym --release Control_R exec xdotool keyup Control_R
