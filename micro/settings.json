@@ -1,3 +1,7 @@
 {
-    "colorscheme": "catppuccin-frappe"
+    "colorscheme": "catppuccin-macchiato",
+    "clipboard": "terminal",
+    "scrollbar": true,
+    "tabstospaces": true,
+    "hlsearch": true
 }

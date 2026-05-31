@@ -34,6 +34,7 @@ alias checkcpufreq='watch -n.5 "grep \"^[c]pu MHz\" /proc/cpuinfo"'
 alias whichpackage='pacman -Qo'
 alias auracheck='aura -Syu && aura -Akaxu'
 alias ff='fzf_file_search'
+alias clearcache='sudo swapoff -a;sudo swapon -a'
 set -U EDITOR subl
 # bun
 set --export BUN_INSTALL "$HOME/.bun"
