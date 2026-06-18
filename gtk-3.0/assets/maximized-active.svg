@@ -7,20 +7,51 @@
 </defs>
 <g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
 
-<g fill="#6e7175" fill-opacity="1" stroke="none" transform="matrix(2.5,0,0,2.5,2.5,2.5)"
-font-family="Inter Display Medium" font-size="13" font-weight="400" font-style="normal" 
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="9" cy="9" r="9"/>
-</g>
-
-<g fill="none" stroke="#31363b" stroke-opacity="1" stroke-width="1.01" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.5,0,0,2.5,2.5,2.5)"
-font-family="Inter Display Medium" font-size="13" font-weight="400" font-style="normal" 
->
-<path vector-effect="none" fill-rule="evenodd" d="M4,9 L9,4 L14,9 L9,14 L4,9"/>
 </g>
 
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Inter Display Medium" font-size="13" font-weight="400" font-style="normal" 
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="50" height="50" preserveAspectRatio="none" image-rendering="optimizeSpeed" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAKPklEQVRoge1aS29kRxU+p6ruox/udre7285kgrxwhBQ2KBILYEcWSIgfgHhIiDVkDfwLxJo1fwKBkEBEQmiQRkEsDHEmjt/u1+37rKpz0Ll2B9vj8TwytrPIkUrtdt/b9X33q1N16qsG+DK+jC/jpkB4/aHOv3fZLgZfaPRFJKKFwNYWqDR9Q1trtXNOE5FaYa77SBBZKUXGGB8EgW+19v32dk1Gmr9PIigEtrZAz2bDoCiKKIqi0HsfBESGAnkhrbUOEZGdc1Yp5ZW11irltNa2LMsqjuOy2z2229s1GX+u1p0REQJmPO5HxphGVVWx1rrZaUZvNePWeyYy30JUD5BhoI3qyA3e+xkDnjLTnivtX7Mi++M8Kz/x3mdhGBbOubzfH5fb2+BeRSF8heuD4XAYKqWaUBQtRuysDfrfiRrxz8Iw/Fqr0cBWswlBaMAYAwolZQCICJx3YCsHaZZBmudcVdWHZV787vRk/CdknkMcp0SUHR8fVwBgX0YdfFkVjo+7Ta11m5m7g273G+126/1Wu/X1tV4X4jh66ibvzx6u1pJGl6MoSjidzCBL00dJkv72ZDb7OyLOvPeL4XCWvYw6L0pEb25uBkVxskK5XqEg6K8P+j/sdjrv93td3Ww0zkA7L08asjyHqqrA+8sTk9YKwjAEub7VaIA2Z+Tk+vFk6qfz5DdHJ+PfK2vHquGTOB4kOzs79kXI6Bclked5x3vdM8ZsPHhj9Ku1/upPN0YDFQYBWOvgdDyF08kE8qIA5zwwAyDipSb/k8/kmnmygKqyEIYBxFEIK+2WQoRvhoHZyPLysSND3nseDoduOp0up+xXJqI2NzdDUUJIoPejB28++PVouPb9/upqDWw8ncPpZFqP/6vAn9fkniRNa+XiKALJLaPNV5XWG8l09ogAPNGcBoMHQoZuInMjkXcAggPv28boLjpY33hj/Scbo8EPuitt6QFOxhMoiuKlCVxt1looq6rOsUYcgTH6bUK02TzZZoV2Ps9oq6rc8Q1D7CYixvf7DUTsAphRr9f99oON0S+7nQ7WJE7Gr6TCs5rMakVRQhzHtToa8d3SuX9nuT0BgCptNl2e5/5ZFYG6YUgZpVQ7AOgh0WB9NPhFd7WLDAST6QyI6bWRWDZP///u7mpHrY/Wfi59CwbBIpiehflZihgiamutV0HRcDgcfu/N9dF3jdaQJGk9DF43iYvKMDFEUQSBCVZL5w7TIv0YQJWLxUKqAXudKtexUw8fPjRBEMic2mHWvfXh4EdBEIBzDvKyvDUSeN6kD+scyIy4MVj7sWAQLIJJsF2H+zoiOkmSGBFbzNxZaTXe7rRbQ/kgzfJbJ4HnLcvyGky73R4KBsEimATbdSPpKSJSwYZhGCG6FoDvDAZr78mqLCu0PKW7ImKdq/s0WsGgv/aeYBFMgk0wPo+ISpJ1Y62N0GETANu9lc678oEserJi3WWzTioUgF5XMGBbMAk2wXgVu7lKpCzLwBgTeeYGIrXCMFhl5jo/5EndZTh7lidBaFYRoeWVahjESDACQHkx6Z8iEscuKEuMtIYYCJtKa1Nv55jvnAgx10u51toIFlQUew+RYLyqyKU3W1uA3je01hQowigMTU8JdqlFpMK8o/zA81YHcz3MwtCsCibBJhgF60XslxRxbhOJEg1gDDEFjTju1tXaPaixjOVIaIRxd1YmAbMxzKQFK8DOtURqpHy2x1aoQVlXlbUa90gEzkdDjUWDYuKlubHEzNflyDJqByTLqkzUkLf3RgSxRpoVVQ7qWmcGbiLymW1DDF4ha63OvvDOg1lGydKUeOa+5CKR+gKxbORGJPCA6J21WRAGK/Jk7kMTPlvDMkT0QODlFRGX0+5npC4vKjs74j15pbyT/QABVbMk+WiZ7PfRmBmmi+S/gkUwCTbBKFgvYr9EZBuAdJ5759AiUakYy4Ojk0f1h3hP0y8A7B8e/VOwCCbBJhgF6yURripZGGONMSURFcCcL9LFYWVdGhjdQnV3Sc91ghJY59MszQ4BMGelCqNUWVxjFV2ttSiOY+ucKzVzDooXwLjY29v/QG6TzL8rNUgcGAY46xsXgkUwCTbBeHVP8hQR8WSDICiBKK0tW4D5wcnph2VZzmXntlygbjcvqG5lVc6kb8EgWASTYBOMV4k8VdePx4BBEGgdsmGGGEE1gKGRV2W11uu9TUQoO0Wlbi8vqqquevk/Hz/5Q1VUHyHiASAdoeGTqqJkb68on0tEYmNjg8vSBwA+ZOBQgVSclQfF4Uq79UDGrtiht0OiAikVPz04+MfpyeQRAhwQ0gEinzAHk06nk0ynU3c1R64jwtPpFMMwxNq6RQwIIFQIYZKkadyI16Io6jnZ9BhRRr2m4SQWalUP3fFk9tEnu3t/QRQSsK8UHCoFx9by/ODgQNTwL2wHiSpVRVo5qW3QMKABQD1N5tM4DFfjOFqVPYpSuvZ1Pw8JcR+LIq+VmExmOzu7u38Ghj0A3FeAB4rgiFUw7XQ6i+vUuImIqAKtVoscM2L92L1iAC1F5WQ2P2Ui1W63R845FHWEjH5JdcT+yfMCKmvrSXFv/+Dxk/2DvzHzHiDso+J9QH3oAU6VUvO9vT1x6f3LGnSUZVltOodE7FEjonCpq2NO03y2yNKk2Yj7WqtI3ELZ0dHyBEhfR+rMna+cgyIvZFaqZ6e8KOY7T3Y/GE9mjwF5X9ZAALXHjIfGuWPLPB+Px8X5UcMreb/01lsl0SJkiMRyEjBMdd3D6K2t0uOT8W5lXdWIoi4qFcpwE3NaXMOqrOq/y7KqrdVc/lfZetssuVCVVfrp/uHjJ7uffmBt9bEMJVQypHi/JmH8cWBp1h3N0/H42SQkXmSZVltbW0F6eLjilep4YwZINESlhow8QOY1ZuyL79RsxqNet/uVdrs1igLT0MbIlvSz8M7Z0rp8sUiPJrPZkywrjgBgjshjRjxFxhMmOmaljrVzJ5po3lpfT7a3t6815V6WyDkZCI6OOi2l1EoQQJ9I9xVznxX3maGnAOSIbYUAW8gcM2KgEYMwNPXhSVW53DNbZLaMWCjgesGlmghMkHBMiGOl/NhaGBNRMhrN0+3tWonnngC/TOGk3gEw+71eQ3xYAc3Mq6KEBljlMyJtRG4RYIzMUT3b4Vn1UJvGwI4RSwVcMKMQWciq7QGmZ8qgvCZEtHhjMsn/BfWJFd3WGaIR29LPZq3CmCYithFxBQBaYh8hYZMQIyHCyBf9J0LGMyLMJSvOmJWQSZk5YeZF7Fymu910d3dXCFw7zb4uIhcnCb2+vh4gps2qCiOtdQOda3ilYkUUsuaASJkLfbBS5NCjJaUqTVSwMbn3Pg/DqmRuZYeHh8tjtls/1b2W0MOHD/VisajP2Z1zgffehMyaguAyEWtdhei11s4YU5+zt9vtcnd3dwnevyqQ17W5UMu2ubkpbqX8LkB779W5KyPrCNeGWRD4KIpoZ2dn+auHZftccRu7JHzB36Lci5cBX/T4H6OWFYs86IqhAAAAAElFTkSuQmCC" />
+</g>
+
+<g fill="none" stroke="#58524d" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,1.5)"
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#58524d" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.38095,0,0,2.38095,0,1.5)"
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="7.5,10.5 10.5,7.5 13.5,10.5 10.5,13.5 " />
+</g>
+
+<g fill="none" stroke="#58524d" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,1.5)"
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#ffeae1" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#ffeae1" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.38095,0,0,2.38095,0,0)"
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="7.5,10.5 10.5,7.5 13.5,10.5 10.5,13.5 " />
+</g>
+
+<g fill="none" stroke="#ffeae1" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Roboto" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>

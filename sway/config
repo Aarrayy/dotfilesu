@@ -1,4 +1,3 @@
-exec /usr/lib/pam_kwallet_init
 #
 # Copy this to ~/.config/sway/config and edit it to your liking.
 #
@@ -14,7 +13,7 @@ set $down j
 set $up k
 set $right l
 # Your preferred terminal emulator
-set $term foot
+set $term alacritty
 # Your preferred application launcher
 # Note: pass the final command to swaymsg so that the resulting window can be opened
 # on the original workspace that the command was run on.
@@ -77,7 +76,7 @@ input "type:keyboard" {
     bindsym $mod+q kill
 
     # Start your launcher
-    bindsym $mod+R exec qs -c noctalia-shell ipc call launcher toggle
+    bindsym $mod+R exec noctalia msg panel-toggle launcher
     
 
     # Drag floating windows by holding down $mod and left mouse button.
@@ -225,21 +224,19 @@ bindsym $mod+Insert exec wlr-randr --output HDMI-A-1 --mode 1440x900
 bindsym $mod+Home exec wlr-randr --output HDMI-A-1 --mode 1920x1080
 
 # Mute volume
-bindsym XF86AudioMute exec qs -c noctalia-shell ipc call volume muteOutput
+bindsym XF86AudioMute exec noctalia msg volume-mute
 
 # Decrease volume
-bindsym XF86AudioLowerVolume exec qs -c noctalia-shell ipc call volume decrease
-
+bindsym XF86AudioLowerVolume exec noctalia msg volume-down
 # Increase volume
-bindsym XF86AudioRaiseVolume exec qs -c noctalia-shell ipc call volume increase
+bindsym XF86AudioRaiseVolume exec noctalia msg volume-up
 
 # Play/Pause
 
-bindsym XF86AudioPlay exec qs -c noctalia-shell ipc call media playPause
-
+bindsym XF86AudioPlay exec noctalia msg media toggle
 # Screenshot
-bindsym $mod+s exec --no-startup-id flameshot gui
 bindsym $mod+shift+s exec --no-startup-id nwg-bar -t bar-screenshot-sway.json
+
 
 #
 # Status Bar:
@@ -247,20 +244,13 @@ bindsym $mod+shift+s exec --no-startup-id nwg-bar -t bar-screenshot-sway.json
 # Read `man 5 sway-bar` for more information about this section.
 
 # Autostart
-exec systemctl --user import-environment DISPLAY WAYLAND_DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP
-exec hash dbus-update-activation-environment 2>/dev/null && \
-dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP
-exec /usr/bin/lxqt-policykit-agent
+exec dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway XDG_SESSION_TYPE=wayland
+exec --no-startup-id sh -lc '[ -x /usr/libexec/pam_kwallet_init ] && /usr/libexec/pam_kwallet_init'
+exec --no-startup-id kded6exec /usr/bin/lxqt-policykit-agent
 exec jamesdsp
-#exec mako
-#exec corectrl
-#exec /usr/bin/swayosd-server & disown
-#exec /usr/bin/copyq & disown
 exec_always autotiling-rs -w 1 2 3 4 5 6 7 8 9
-#exec /usr/bin/waybar -c $HOME/.config/waybar/sway/config.jsonc -s $HOME/.config/waybar/sway/style.css
 exec --no-startup-id gnome-keyring-daemon --start --components=pkcs11,secrets,ssh
 exec wl-clip-persist --clipboard regular --reconnect-tries 0 >/dev/null 2>&1
-exec qs -c noctalia-shell
 # Sway variables
 
 include /etc/sway/config.d/*
@@ -343,3 +333,5 @@ client.unfocused        $bground $bground $fground $bground   $bground
 client.urgent           $bground $bground $fground $bground   $red
 client.placeholder      $bground $bground $fground $bground   $bground
 client.background       $bground
+
+include ~/.config/sway/noctalia
