@@ -11,11 +11,4 @@ gpus:
       - VramClock
     - - FanPwm
     - []
-  1002:6811-1462:2015-0000:01:00.0:
-    plots:
-    - - !Temperature edge
-    - - GpuClock
-      - VramClock
-    - - FanPwm
-    - []
 theme: automatic
