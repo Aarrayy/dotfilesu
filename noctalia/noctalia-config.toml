@@ -1,0 +1,120 @@
+[accessibility]
+font_scale = 1.1000000089406967
+ui_scale = 1.1000000089406967
+
+[bar.default]
+center = [ "network_rx", "network_tx", "ram", "cpu" ]
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "volume",
+    "control-center",
+    "UmbrielMod",
+    "session",
+    "bar",
+    "wallhaven"
+]
+scale = 1.2000000104308128
+start = [ "workspaces", "clock", "weather" ]
+
+[location]
+auto_locate = true
+
+[lockscreen]
+lock_before_suspend = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0000610351562
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = [ "noctalia/wallhaven", "thaer99ob/default-apps" ]
+
+[shell]
+font_family = "Adwaita Sans"
+polkit_agent = true
+telemetry_enabled = true
+umbriel_audio_provider_enabled = true
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.screenshot]
+    annotate = true
+
+[system.monitor]
+cpu_poll_seconds = 1
+network_poll_seconds = 1
+
+[theme]
+builtin = "Eldritch"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "wallpaper"
+
+    [theme.templates]
+    builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
+    community_ids = [ "pywalfox", "zed", "fastfetch" ]
+
+[wallpaper.default]
+path = "/home/array/Pictures/wallhaven-ogw9v9.jpg"
+
+[wallpaper.last]
+path = "/home/array/Pictures/wallhaven-ogw9v9.jpg"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/array/Pictures/wallhaven-ogw9v9.jpg"
+
+[weather]
+refresh_minutes = 20
+
+[widget.UmbrielMod]
+glyph = "automation"
+type = "custom_button"
+
+    [widget.UmbrielMod.actions]
+    left = "exec umbrielmod"
+
+[widget.bar]
+type = "ishan0121/wallpaper-deck:bar"
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
