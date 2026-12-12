@@ -1,9 +1,10 @@
 [accessibility]
-font_scale = 1.1000000089406967
+font_scale = 1.1500000096857548
 ui_scale = 1.1000000089406967
 
 [bar.default]
-center = [ "network_rx", "network_tx", "ram", "cpu" ]
+background_opacity = 0.8499999810010195
+contact_shadow = true
 end = [
     "media",
     "tray",
@@ -14,16 +15,26 @@ end = [
     "control-center",
     "UmbrielMod",
     "session",
-    "bar",
-    "wallhaven"
+    "bar"
 ]
-scale = 1.2000000104308128
-start = [ "workspaces", "clock", "weather" ]
+font_family = "Inter Display"
+margin_ends = "21%"
+scale = 1.400000013411045
+start = [ "workspaces", "wallpaper" ]
 
-[location]
-auto_locate = true
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
 
 [lockscreen]
+blur_intensity = 0.6999999843537807
 lock_before_suspend = false
 
 [lockscreen_widgets]
@@ -65,20 +76,29 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
         show_unlock_hint = true
         show_weather = true
 
+[plugin_settings."ishan0121/wallpaper-deck"]
+remember_last_tab = true
+wallhaven_api_key = "jt4hUbCZU9rv9ukUMK8xOfYWzKPnohRF"
+
+[plugin_settings."noctalia/wallhaven"]
+browser_layer = "top"
+
 [plugins]
-enabled = [ "noctalia/wallhaven", "thaer99ob/default-apps" ]
+enabled = [ "thaer99ob/default-apps", "ishan0121/wallpaper-deck" ]
 
 [shell]
-font_family = "Adwaita Sans"
+external_ip_enabled = true
+font_family = "Inter Display"
 polkit_agent = true
 telemetry_enabled = true
 umbriel_audio_provider_enabled = true
 
-    [shell.greeter_sync]
-    auto_sync = true
+    [shell.panel]
+    transparency_mode = "glass"
 
     [shell.screenshot]
     annotate = true
+    region_dim_opacity = 0.5999999865889549
 
 [system.monitor]
 cpu_poll_seconds = 1
@@ -86,24 +106,29 @@ network_poll_seconds = 1
 
 [theme]
 builtin = "Eldritch"
-community_palette = "Oxocarbon"
-mode = "dark"
-source = "wallpaper"
+community_palette = "Aura"
+custom_palette = "proton-color-2x-fth"
+source = "custom"
+wallpaper_scheme = "faithful"
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
-    community_ids = [ "pywalfox", "zed", "fastfetch" ]
+    builtin_ids = [ "alacritty", "btop", "foot", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "umbriel" ]
+    community_ids = [ "pywalfox", "micro", "sublime-text", "vscode", "zed", "fuzzel", "rofi", "fastfetch", "bat", "fzf" ]
 
 [wallpaper.default]
-path = "/home/array/Pictures/wallhaven-ogw9v9.jpg"
+path = "/home/array/Pictures/rqwtszhpyd5g1.png"
 
 [wallpaper.last]
-path = "/home/array/Pictures/wallhaven-ogw9v9.jpg"
+path = "/home/array/Pictures/rqwtszhpyd5g1.png"
 
 [wallpaper.monitors.HDMI-A-1]
-path = "/home/array/Pictures/wallhaven-ogw9v9.jpg"
+path = "/home/array/Pictures/rqwtszhpyd5g1.png"
+
+[[wallpaper.favorite]]
+path = "/home/array/Pictures/wallhaven-5dqep7.jpg"
 
 [weather]
+enabled = false
 refresh_minutes = 20
 
 [widget.UmbrielMod]
@@ -116,5 +141,11 @@ type = "custom_button"
 [widget.bar]
 type = "ishan0121/wallpaper-deck:bar"
 
-[widget.wallhaven]
-type = "noctalia/wallhaven:wallhaven"
+[widget.media]
+hide_when_no_media = true
+
+[widget.network]
+show_label = false
+
+[widget.sysmon]
+visualization = "none"
