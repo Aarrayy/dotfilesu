@@ -5,11 +5,11 @@ ui_scale = 1.1000000089406967
 [bar.default]
 background_opacity = 0.8499999810010195
 contact_shadow = true
-end = [ "tray", "clipboard", "network", "volume", "control-center", "UmbrielMod", "bar" ]
+end = [ "tray", "clipboard", "network", "volume", "control-center", "UmbrielMod" ]
 font_family = "Inter Display"
 margin_ends = "21%"
 scale = 1.400000013411045
-start = [ "workspaces", "wallpaper", "widget", "color_picker" ]
+start = [ "workspaces", "wallpaper", "bar", "color_picker" ]
 
 [control_center.media]
 show_visualizer = false
@@ -79,7 +79,7 @@ wallhaven_api_key = "jt4hUbCZU9rv9ukUMK8xOfYWzKPnohRF"
 browser_layer = "top"
 
 [plugins]
-enabled = [ "thaer99ob/default-apps", "ishan0121/wallpaper-deck", "tordex/processes", "oldirtty/color_picker" ]
+enabled = [ "thaer99ob/default-apps", "ishan0121/wallpaper-deck", "oldirtty/color_picker" ]
 
 [shell]
 external_ip_enabled = true
@@ -120,6 +120,7 @@ wallpaper_scheme = "m3-fruit-salad"
         "fuzzel",
         "rofi",
         "fastfetch",
+        "cachyos-pi",
         "bat",
         "fzf"
     ]
@@ -159,5 +160,6 @@ show_label = false
 [widget.sysmon]
 visualization = "none"
 
-[widget.widget]
-type = "tordex/processes:widget"
+[widget.workspaces]
+hide_when_empty = true
+show_labels = false
