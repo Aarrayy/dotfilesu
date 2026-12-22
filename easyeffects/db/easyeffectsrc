@@ -10,15 +10,15 @@ visiblePage=pluginsPage
 outputDevice=alsa_output.pci-0000_09_00.4.analog-stereo
 plugins=equalizer#0,bass_enhancer#0,limiter#0,multiband_compressor#0
 visiblePage=pluginsPage
-visiblePlugin=multiband_compressor#0
+visiblePlugin=equalizer#0
 
 [Style]
 forceBreezeTheme=false
 
 [Window]
 autostartOnLogin=true
-height=1030
+height=1046
 noWindowAfterStarting=true
-width=1904
+width=960
 xdgGlobalShortcuts=true
 xdgGlobalShortcutsBound=true
