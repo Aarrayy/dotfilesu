@@ -135,13 +135,13 @@ favorite = []
 fill_mode = "center"
 
     [wallpaper.default]
-    path = "/home/user/Pictures/Cachy depths 5K.png"
+    path = "~/.cache/noctalia/wallpapers/default.png"
 
     [wallpaper.last]
-    path = "/home/user/Pictures/Cachy depths 5K.png"
+    path = "~/.cache/noctalia/wallpapers/default.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/user/Pictures/Cachy depths 5K.png"
+    path = "~/.cache/noctalia/wallpapers/default.png"
 
 [weather]
 enabled = false

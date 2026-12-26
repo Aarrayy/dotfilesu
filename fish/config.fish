@@ -40,6 +40,6 @@ function __umbriel_complete
 end
 complete -c umbriel -f -a '(__umbriel_complete)'
 # Added by LM Studio CLI (lms)
-set -gx PATH $PATH /home/user/.lmstudio/bin
+set -gx PATH $PATH $HOME/.lmstudio/bin $HOME/.local/bin
 # End of LM Studio CLI section
 
