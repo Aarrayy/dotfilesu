@@ -8,6 +8,10 @@
 # Includes
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
+files = [
+    "/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
+    "/usr/share/umbriel/effects/animation/squash/effect.toml",
+]
 
 [include.optional]
 files = ["noctalia.toml"]
@@ -30,6 +34,7 @@ show_cheatsheet = false
 border_width = 2        # Lets Noctalia's dynamic focus border colors show
 outer_border_width = 1  # Crisp 1px outer ring on 1080p
 corner_radius = 12      # Balanced rounding for 1080p without clipping UI corners
+drag_opacity = 0.9
 
 [appearance.shadow]
 enabled = true
@@ -54,6 +59,7 @@ saturation = 1.25       # Keeps wallpaper colors from looking washed out
 
 [appearance.tab_bar]
 font = "Inter Medium 10"
+hide_when_single = true
 
 [appearance.title_bar]
 font = "Inter Medium 10"
@@ -170,6 +176,11 @@ Pause = { action = "spawn systemctl suspend", repeat = false }
 Print = { action = "spawn noctalia msg screenshot-region --annotate --copy-to-clipboard --no-save-to-file", repeat = false }
 "Mod+Shift+S" = "spawn noctalia msg panel-toggle session"
 
+# Noctalia keybinds
+
+"Alt+Tab" = "spawn noctalia msg window-switcher hold"
+"Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
+
 # ==============================================================================
 # Layout
 # https://docs.noctalia.dev/umbriel/layout/
@@ -262,6 +273,7 @@ blur_popups = false
 [[layer_rule]]
 match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
 blur = true
+blur_ignore_alpha = 0.6
 blur_optimized = false
 blur_popups = false
 
@@ -281,6 +293,10 @@ mode = "1920x1080@59.94"
 
 [workspaces]
 back_and_forth = true
+
+# ==============================================================================
+# Animation (paced for 60Hz)
+# https://docs.noctalia.dev/umbriel/animation/
 
 # ==============================================================================
 # Animation (paced for 60Hz)
@@ -312,13 +328,29 @@ scale = 0.95
 curve = "coloros_exit"
 duration_ms = 180
 
+[animation.windows_minimize]
+enabled = true
+scale = 0.75
+curve = "coloros_exit"
+duration_ms = 190
+
 [animation.windows_move]
 enabled = true
 curve = "coloros_ui"
+effect = "squash"
 
 [animation.windows_resize]
 enabled = true
 curve = "coloros_ui"
+
+[animation.windows_drag]
+physics = true
+stiffness = 95.0
+damping = 13.0
+coupling = 150.0
+pointer_response = 1.1
+max_displacement_px = 55.0
+settle_after_pause_s = 0.25
 
 [animation.windows_opacity]
 enabled = true
@@ -327,8 +359,10 @@ duration_ms = 180
 
 [animation.workspaces]
 enabled = true
-style = "slide"
-curve = "coloros_stage"
+style = "reveal"
+effect = "workspace_wipe"
+curve = "coloros_decel"
+duration_ms = 230
 
 [animation.overview]
 enabled = true
@@ -355,3 +389,4 @@ dim = 0.12
 
 [animation.layers]
 enabled = false
+curve = "spring:1,950"
