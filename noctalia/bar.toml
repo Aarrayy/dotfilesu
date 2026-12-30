@@ -1,0 +1,82 @@
+[bar]
+order = ["default"]
+
+[bar.default]
+position = "top"        # Flip to "bottom" for a true Pixel Tablet / ChromeOS shelf feel
+enabled = true
+auto_hide = false
+smart_auto_hide = false
+reserve_space = true
+layer = "top"
+
+# Full-pill geometry (radius = thickness / 2) aligned with Umbriel's gap = 8
+thickness = 36
+margin_edge = 8
+margin_ends = 8
+margin_opposite_edge = 0
+padding = 8
+widget_spacing = 8
+radius = 18
+concave_edge_corners = false
+
+# Opaque/tonal M3 surface instead of see-through Apple glass
+background_opacity = 0.94
+compositor_blur = false
+border_width = 0.0
+shadow = true
+contact_shadow = false
+panel_overlap = 0
+
+scale = 1.0
+font_scale = 1.0
+font_weight = 500
+font_family = "Inter"
+hover_highlight = true
+show_tooltip = true
+
+# Tonal M3 chips with zero borders
+capsule = false
+capsule_fill = "surface_container_high"
+capsule_thickness = 0.78
+capsule_opacity = 1.0
+capsule_padding = 8
+capsule_border_width = 0.0
+
+start  = ["workspaces", "group:tools"]
+center = ["clock"]
+end    = ["media", "tray", "group:system"]
+
+[[bar.default.capsule_group]]
+id = "tools"
+members = ["wallpaper", "clipboard", "color_picker", "theme_mode"]
+fill = "surface_container_high"
+border_width = 0.0
+padding = 8.0
+opacity = 1.0
+widget_spacing = 6
+enabled = true
+
+[[bar.default.capsule_group]]
+id = "system"
+members = ["notifications", "network", "volume", "control-center", "settings"]
+fill = "surface_container_high"
+border_width = 0.0
+padding = 8.0
+opacity = 1.0
+widget_spacing = 8
+enabled = true
+
+[widget.workspaces]
+capsule = true
+capsule_fill = "surface_container_high"
+capsule_opacity = 1.0
+
+[widget.clock]
+capsule = true
+capsule_fill = "surface_container_high"
+capsule_opacity = 1.0
+font_weight = 600
+
+[widget.tray]
+match_adjacent_spacing = true
+hide_passive = true

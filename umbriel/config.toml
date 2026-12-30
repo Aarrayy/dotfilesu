@@ -8,61 +8,17 @@
 # Includes
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
-files = [
-    "/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
-    "/usr/share/umbriel/effects/animation/squash/effect.toml",
-]
+files = []
 
 [include.optional]
-files = ["noctalia.toml"]
+files = ["/home/array/.config/mandara/generated/umbriel.toml"]
 
 # ==============================================================================
 # General
 # https://docs.noctalia.dev/umbriel/configuration/#general
 [general]
-autostart = [
-    "noctalia",
-    "/usr/lib/pam_kwallet_init"
-]
+autostart = ["/usr/lib/pam_kwallet_init", "mandara"]
 show_cheatsheet = false
-
-# ==============================================================================
-# Appearance
-# Tuned for 1080p (~102.5 PPI, scale = 1.0)
-# https://docs.noctalia.dev/umbriel/appearance/
-[appearance]
-border_width = 2        # Lets Noctalia's dynamic focus border colors show
-outer_border_width = 1  # Crisp 1px outer ring on 1080p
-corner_radius = 12      # Balanced rounding for 1080p without clipping UI corners
-drag_opacity = 0.9
-
-[appearance.shadow]
-enabled = true
-softness = 18           # Smoother falloff at 1x scale
-offset_x = 0            # Centered horizontally
-offset_y = 4            # Subtle downward elevation
-
-[colors]
-shadow = "#00000066"    # ~40% alpha for clean contrast on dark & light themes
-# backdrop = "#000000FF"
-
-[appearance.blur]
-enabled = true
-client_requests = true
-optimized = true        # Cached wallpaper blur by default; floating rule enables live blur below
-passes = 3              # Cleaner & lighter at 1080p than 4 passes
-radius = 5
-noise = 0.015           # Prevents 8-bit banding on 1080p panels
-brightness = 0.88       # Slightly darker for better white text contrast
-contrast = 0.9
-saturation = 1.25       # Keeps wallpaper colors from looking washed out
-
-[appearance.tab_bar]
-font = "Inter Medium 10"
-hide_when_single = true
-
-[appearance.title_bar]
-font = "Inter Medium 10"
 
 # ==============================================================================
 # Input
@@ -78,7 +34,7 @@ sensitivity = 0.0
 accel_profile = "flat"
 
 [input.focus]
-follows_mouse = "sloppy"
+follows_mouse = "always"
 
 # ==============================================================================
 # Keybinds
@@ -87,21 +43,21 @@ follows_mouse = "sloppy"
 [keybinds]
 
 # Applications and session
-"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+Return" = { action = "spawn alacritty", repeat = false }
 "Mod" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 
 # Media, volume and brightness keys routed through Noctalia
-"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
-"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
-"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
-"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+# mandara-retired: "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+# mandara-retired: "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+# mandara-retired: "XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+# mandara-retired: "XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+# mandara-retired: "XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+# mandara-retired: "XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+# mandara-retired: "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+# mandara-retired: "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
 # Focus and movement
 "Mod+Left" = "window-focus-left"
@@ -165,36 +121,18 @@ follows_mouse = "sloppy"
 "Mod+Shift+9" = "window-move-to-workspace-silent --index 9"
 
 # Scratchpad
-"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Space" = "scratchpad-toggle"
-"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
-"Mod+Tab" = "scratchpad-focus-next"
 "Mod+E" = { action = "spawn luciole", repeat = false }
 Pause = { action = "spawn systemctl suspend", repeat = false }
 "Mod+Insert" = { action = "spawn wlr-randr --output HDMI-A-1 --mode 1440x900@74.984Hz", repeat = false }
 "Mod+Home" = { action = "spawn wlr-randr --output HDMI-A-1 --mode 1920x1080@59.940Hz", repeat = false }
-Print = { action = "spawn noctalia msg screenshot-region --annotate --copy-to-clipboard --no-save-to-file", repeat = false }
-"Mod+Shift+S" = "spawn noctalia msg panel-toggle session"
+# mandara-retired: Print = { action = "spawn noctalia msg screenshot-region --annotate --copy-to-clipboard --no-save-to-file", repeat = false }
+# mandara-retired: "Mod+Shift+S" = "spawn noctalia msg panel-toggle session"
 
 # Noctalia keybinds
 
-"Alt+Tab" = "spawn noctalia msg window-switcher hold"
-"Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
+# mandara-retired: "Alt+Tab" = "spawn noctalia msg window-switcher hold"
+# mandara-retired: "Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
 
-# ==============================================================================
-# Layout
-# https://docs.noctalia.dev/umbriel/layout/
-[layout]
-mode = "dwindle"
-extent_presets = [0.333, 0.5, 0.667]
-gap = 6                 # Gives rounded tiles and focus borders clean breathing room at 1080p
-
-[layout.stacking]
-
-[layout.scrolling]
-default_extent_fraction = 0.5
-
-# ==============================================================================
 # Window rules
 # Rules combine in order, with later values overriding earlier ones.
 # https://docs.noctalia.dev/umbriel/window-rules/
@@ -262,18 +200,17 @@ blur_client_requests = true
 # Layer rules
 # https://docs.noctalia.dev/umbriel/layer-rules/
 
-# Bar and desktop widgets stay unblurred over the wallpaper.
+# Bar and desktop widgets stay unblurred
 [[layer_rule]]
-match.namespace = "^noctalia-(bar-[^\"]+|desktop-widget-[^\"]*)$"
+match.namespace = "^noctalia-(bar-.*|desktop-widget-.*)$"
 blur = false
 blur_popups = false
 
-# Panels, the dock, notifications, and OSDs open over windows, so blur live content behind them.
-# Set blur = false here if you prefer Noctalia overlays without blur.
+# Overlays (launcher, panels, notifications, OSD, dock, window-switcher)
 [[layer_rule]]
-match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd|launcher|window-switcher)$"
 blur = true
-blur_ignore_alpha = 0.6
+blur_ignore_alpha = 0.15
 blur_optimized = false
 blur_popups = false
 
@@ -294,99 +231,76 @@ mode = "1920x1080@59.94"
 [workspaces]
 back_and_forth = true
 
-# ==============================================================================
-# Animation (paced for 60Hz)
-# https://docs.noctalia.dev/umbriel/animation/
 
-# ==============================================================================
-# Animation (paced for 60Hz)
-# https://docs.noctalia.dev/umbriel/animation/
+[layout]
+mode = "dwindle"
+
+[appearance.blur]
+enabled = true
+optimized = false      # Huge performance win; caches wallpaper blur
+passes = 3            # 3 passes avoids banding while staying fast at 1080p
+radius = 5            # Smooth frosted look
+noise = 0.015         # Subtle grain prevents color banding on older TN panels
+brightness = 0.92
+contrast = 0.95
+saturation = 1.15     # Compensates for washed-out colors on older 60Hz TN panels
+
+[appearance.shadow]
+enabled = true
+softness = 15       # Crisp depth without muddy gray gradients on TN panels
+offset_x = 0        # Centered horizontally for a modern floating look
+offset_y = 4        # Subtle downward drop
+
 [animation]
 enabled = true
-duration_ms = 240
-curve = "coloros_decel"
-
-[animation.beziers]
-coloros_decel = [0.22, 0.9, 0.32, 1.0]
-coloros_exit  = [0.38, 0.0, 0.78, 0.45]
-
-[animation.springs]
-coloros_ui    = { damping = 0.98, stiffness = 700 }
-coloros_stage = { damping = 1.0,  stiffness = 580 }
+curve = "spring:1,1000"
+duration_ms = 200
 
 [animation.windows_in]
 enabled = true
 style = "popin"
-scale = 0.93
-curve = "coloros_decel"
-duration_ms = 250
+scale = 0.88
+curve = "spring:1,1200"
 
 [animation.windows_out]
 enabled = true
 style = "popin"
-scale = 0.95
-curve = "coloros_exit"
-duration_ms = 180
-
-[animation.windows_minimize]
-enabled = true
-scale = 0.75
-curve = "coloros_exit"
-duration_ms = 190
+scale = 0.88
+curve = "spring:1,1400"   # Slightly faster close so desktop feels snappy
 
 [animation.windows_move]
 enabled = true
-curve = "coloros_ui"
-effect = "squash"
-
-[animation.windows_resize]
-enabled = true
-curve = "coloros_ui"
-
-[animation.windows_drag]
-physics = true
-stiffness = 95.0
-damping = 13.0
-coupling = 150.0
-pointer_response = 1.1
-max_displacement_px = 55.0
-settle_after_pause_s = 0.25
-
-[animation.windows_opacity]
-enabled = true
-curve = "coloros_decel"
-duration_ms = 180
+curve = "spring:1,950"
 
 [animation.workspaces]
 enabled = true
-style = "reveal"
-effect = "workspace_wipe"
-curve = "coloros_decel"
-duration_ms = 230
+style = "slide"
+curve = "spring:1,950"
 
 [animation.overview]
 enabled = true
-curve = "coloros_ui"
-workspace_curve = "coloros_stage"
+curve = "spring:1,1000"
 
 [animation.scratchpad]
 enabled = true
-curve = "coloros_ui"
-dim = 0.65
-blur = true
+curve = "spring:1,1100"
 
-[animation.dialogs]
+[animation.windows_opacity]
 enabled = true
-dim = 0.3
+duration_ms = 180
+curve = "easeout"
 
 [animation.border]
 enabled = true
-curve = "coloros_ui"
+curve = "spring:1,1000"
 
 [animation.dim_unfocused]
 enabled = true
-dim = 0.12
+duration_ms = 180
+curve = "easeout"
+
+[animation.windows_drag]
+physics = false           # Keep off at 60Hz to avoid drag stutter
 
 [animation.layers]
-enabled = false
-curve = "spring:1,950"
+enabled = false           # Let Noctalia handle its own shell animations

@@ -1,4 +1,10 @@
 {
-  "last_version": "v1.0.3",
-  "show_test_drive": true
+  "last_version": "v1.1.1",
+  "show_test_drive": true,
+  "editable_includes": [
+    "/home/array/.config/mandara/generated/umbriel.toml"
+  ],
+  "new_entry_files": {
+    "window_rule": "/home/array/.config/mandara/generated/umbriel.toml"
+  }
 }

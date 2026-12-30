@@ -1,0 +1,2569 @@
+# Mandara Shell settings export (the full configuration).
+# Import with `mandara msg config import <file>` or Studio → Profiles & backup.
+
+[appearance]
+app_icon_shape = "original"
+bar_icons = "color"
+icon_theme = "Colloid"
+icons_offered = true
+launcher_icon = "grid"
+launcher_icons = "color"
+
+[apps]
+browser = ""
+con = true
+file_manager = ""
+id_map = []
+playhead = true
+run_autostart = false
+skwir = true
+terminal = ""
+
+[audio]
+hidden_devices = []
+overamplify = true
+routes = []
+volume_step = 5
+
+[audio.device_labels]
+
+[[bar_menu.items]]
+enabled = true
+id = "main-menu"
+
+[[bar_menu.items]]
+enabled = true
+id = "studio"
+
+[[bar_menu.items]]
+enabled = true
+id = "launcher"
+
+[[bar_menu.items]]
+enabled = true
+id = "screenshot"
+
+[[bar_menu.items]]
+enabled = true
+id = "clipboard"
+
+[[bar_menu.items]]
+enabled = true
+id = "wallpaper"
+
+[[bar_menu.items]]
+enabled = true
+id = "next-wallpaper"
+
+[[bar_menu.items]]
+enabled = true
+id = "profiles"
+
+[bars]
+order = ["main"]
+
+[bars.main]
+accent_line = true
+blur = true
+capsule_fill = "container"
+capsule_outline = false
+capsule_strength = 1.0
+capsules = false
+center = [
+    "weather",
+    "clock",
+    "media",
+]
+center_align = "screen"
+chip_padding = 9.0
+chip_spacing = 2.0
+click_through = false
+compact_height = 24.0
+corner_radius = 15.0
+edge_gap = 6.0
+enabled = true
+flare_radius = 18.0
+floating_frame = false
+font_weight = 0
+frame_thickness = 6.0
+height = 30.0
+hidden_items = []
+hover_highlight = true
+icon_fill = "match"
+icon_scale = 1.0
+icon_shape = "match"
+item_capsules = false
+item_inset = 3.0
+item_shape = "capsule"
+layout = "floating-pills"
+left = [
+    "launcher",
+    "workspaces",
+    "active-window",
+]
+name = "Main bar"
+notch_width = 0.8199999928474426
+opacity = 0.9200000166893005
+over_fullscreen = false
+panel_radius = 26.0
+pill_rows = "single"
+position = "top"
+preset_kept = [
+    "workspaces",
+    "wallpaper",
+    "screenshot",
+    "clock",
+    "power",
+    "notifications",
+]
+right = [
+    "privacy",
+    "clipboard",
+    "resources",
+    "tray",
+    "network",
+    "audio",
+    "notifications",
+]
+right_click = "main-menu"
+right_click_gaps = false
+rim_intensity = 0.8199999928474426
+rim_width = 1.0
+screen_frame = false
+scroll = "none"
+separator = "none"
+shadow = true
+shadow_strength = 0.5
+show_seconds = false
+side_gap = 8.0
+text_scale = 1.0
+tint = 0.07999999821186066
+vertical_width = 40.0
+window_gap = 0.0
+yours = [
+    "clipboard",
+    "privacy",
+]
+
+[bars.main.auto_hide]
+delay_ms = 600
+mode = "never"
+reveal_on_workspace_switch = true
+
+[bars.main.displays]
+outputs = []
+show_on = "all"
+
+[[bars.main.layout_items]]
+id = "launcher"
+index = 0
+zone = "start"
+
+[[bars.main.layout_items]]
+id = "workspaces"
+index = 1
+zone = "start"
+
+[[bars.main.layout_items]]
+id = "active-window"
+index = 2
+zone = "start"
+
+[[bars.main.layout_items]]
+id = "weather"
+index = 0
+zone = "middle"
+
+[[bars.main.layout_items]]
+id = "clock"
+index = 1
+zone = "middle"
+
+[[bars.main.layout_items]]
+id = "media"
+index = 2
+zone = "middle"
+
+[[bars.main.layout_items]]
+id = "notes"
+index = 0
+zone = "end"
+
+[[bars.main.layout_items]]
+id = "resources"
+index = 1
+zone = "end"
+
+[[bars.main.layout_items]]
+id = "tray"
+index = 2
+zone = "end"
+
+[[bars.main.layout_items]]
+id = "network"
+index = 3
+zone = "end"
+
+[[bars.main.layout_items]]
+id = "bluetooth"
+index = 4
+zone = "end"
+
+[[bars.main.layout_items]]
+id = "audio"
+index = 5
+zone = "end"
+
+[[bars.main.layout_items]]
+id = "notifications"
+index = 6
+zone = "end"
+
+[[bars.main.layout_items]]
+id = "session"
+index = 7
+zone = "end"
+
+[bars.main.middle_click]
+action = "none"
+command = ""
+
+[bluetooth]
+auto_connect = false
+connect_notifications = false
+pairing_agent = false
+
+[calendar]
+agenda_days = 7
+enabled = true
+hide_past = true
+honour_event_alarms = true
+refresh_minutes = 30
+reminder_minutes = 10
+reminders = true
+sources = []
+
+[clipboard]
+auto_clear_hours = 0
+clear_on_lock = false
+clear_on_start = false
+click_action = "copy"
+confirm_clear = true
+enabled = true
+exclude_apps = [
+    "org.keepassxc.KeePassXC",
+    "keepassxc",
+    "1password",
+    "Bitwarden",
+    "com.bitwarden.desktop",
+    "org.gnome.World.Secrets",
+]
+exclude_password_managers = true
+image_command = ""
+images = true
+keep_from_closed_apps = false
+kind_chips = true
+max_collected = 500
+max_entries = 200
+max_image_mb = 32
+max_pinned = 25
+max_text_kb = 256
+persist = true
+pinned_shown = 4
+preview_lines = 3
+
+[compositor]
+autostart = true
+doctor_notify = true
+keybinds_version = 2
+manage = true
+mango_blur = true
+mango_blur_optimized = true
+mango_sync_obj = true
+outputs = []
+tag_rules = []
+
+[compositor.hyprland]
+
+[compositor.input.cursor]
+size = 32
+theme = "Bibata-Modern-Classic"
+
+[compositor.input.keyboard]
+layouts = []
+
+[compositor.input.keyboard.labels]
+
+[compositor.input.mouse]
+
+[compositor.input.touchpad]
+
+[[compositor.keybinds]]
+key = "space"
+mods = ["super"]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "launcher toggle"
+
+[[compositor.keybinds]]
+key = "space"
+mods = [
+    "super",
+    "alt",
+]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "launcher toggle"
+
+[[compositor.keybinds]]
+key = "b"
+mods = ["super"]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "sidebar toggle"
+
+[[compositor.keybinds]]
+key = "e"
+mods = [
+    "super",
+    "shift",
+]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "session menu toggle"
+
+[[compositor.keybinds]]
+key = "Delete"
+mods = [
+    "ctrl",
+    "alt",
+]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "session menu toggle"
+
+[[compositor.keybinds]]
+key = "s"
+mods = [
+    "super",
+    "shift",
+]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "screenshot region"
+
+[[compositor.keybinds]]
+key = "v"
+mods = [
+    "super",
+    "shift",
+]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "panel toggle clipboard"
+
+[[compositor.keybinds]]
+key = "v"
+mods = ["alt"]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "panel toggle clipboard"
+
+[[compositor.keybinds]]
+key = "Print"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "screenshot screen"
+
+[[compositor.keybinds]]
+key = "Print"
+mods = ["ctrl"]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "screenshot region"
+
+[[compositor.keybinds]]
+key = "Print"
+mods = ["alt"]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "screenshot window"
+
+[[compositor.keybinds]]
+key = "t"
+mods = [
+    "super",
+    "shift",
+]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "theme mode toggle"
+
+[[compositor.keybinds]]
+key = "w"
+mods = [
+    "ctrl",
+    "shift",
+]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "wallpaper picker toggle"
+
+[[compositor.keybinds]]
+key = "Tab"
+mods = ["alt"]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "switcher next"
+
+[[compositor.keybinds]]
+key = "Tab"
+mods = [
+    "alt",
+    "shift",
+]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "switcher prev"
+
+[[compositor.keybinds]]
+key = "XF86AudioMute"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "audio mute-all toggle"
+
+[[compositor.keybinds]]
+key = "XF86AudioRaiseVolume"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "audio volume up"
+
+[[compositor.keybinds]]
+key = "XF86AudioLowerVolume"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "audio volume down"
+
+[[compositor.keybinds]]
+key = "XF86MonBrightnessUp"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "brightness up"
+
+[[compositor.keybinds]]
+key = "XF86MonBrightnessDown"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "brightness down"
+
+[[compositor.keybinds]]
+key = "XF86AudioPlay"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "media play-pause"
+
+[[compositor.keybinds]]
+key = "XF86AudioPause"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "media play-pause"
+
+[[compositor.keybinds]]
+key = "XF86AudioNext"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "media next"
+
+[[compositor.keybinds]]
+key = "XF86AudioPrev"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "media previous"
+
+[[compositor.keybinds]]
+key = "XF86AudioMicMute"
+mods = []
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "audio mic mute"
+
+[compositor.look]
+gaps_follow_bar = false
+rounding = 20
+
+[compositor.look.windows]
+speed = 1.0
+style = "compositor"
+
+[compositor.mango_fx]
+
+[compositor.niri]
+outputs = []
+preset_column_widths = []
+
+[[compositor.window_rules]]
+app_id = '^org\.mandara\.studio$'
+floating = true
+
+[datetime]
+bar_date_format = ""
+bar_show_date = true
+bar_time_format = ""
+desktop_calendar = "auto"
+desktop_numerals = "auto"
+eastern_numerals = false
+hijri_dates = false
+leading_zero_12h = false
+lock_date_format = ""
+lock_time_format = ""
+time_locale = "auto"
+week_numbers = false
+weekend = "auto"
+
+[desktop.menu]
+animation = "follow"
+gesture = "both"
+item_size = 44.0
+labels = "around"
+opacity = 0.9599999785423279
+radius = 100.0
+speed = 1.0
+style = "classic"
+submenu = "hover"
+
+[[desktop.menu.items]]
+enabled = true
+id = "edit-desktop"
+
+[[desktop.menu.items]]
+enabled = true
+id = "add-widget"
+
+[[desktop.menu.items]]
+enabled = true
+id = "toggle-widgets"
+
+[[desktop.menu.items]]
+enabled = true
+id = "change-wallpaper"
+
+[[desktop.menu.items]]
+enabled = true
+id = "next-wallpaper"
+
+[[desktop.menu.items]]
+enabled = true
+id = "themes"
+
+[[desktop.menu.items]]
+enabled = true
+id = "displays"
+
+[[desktop.menu.items]]
+enabled = true
+id = "terminal"
+
+[[desktop.menu.items]]
+enabled = true
+id = "screenshot"
+
+[[desktop.menu.items]]
+enabled = true
+id = "studio"
+
+[desktop.widgets]
+animate_while_covered = false
+hidden = false
+migrated = true
+version = 2
+
+[[desktop.widgets.items]]
+card = "now-playing"
+enabled = true
+id = "card-1"
+kind = "card"
+
+[desktop.widgets.items.options]
+grace_s = 8
+lyric_lines = 3
+squiggle = true
+width = 360.0
+
+[desktop.widgets.items.place]
+anchor = "top"
+depth = "behind"
+displays = []
+flip_x = false
+flip_y = false
+opacity = 1.0
+rotation = 0.0
+scale = 1.0
+x = 0.0
+y = 0.04386971890926361
+
+[[desktop.widgets.items]]
+card = "framed-bars"
+enabled = true
+id = "card-2"
+kind = "card"
+
+[desktop.widgets.items.options]
+bars = 24
+height = 150.0
+opacity = 0.8500000238418579
+width = 360.0
+
+[desktop.widgets.items.place]
+anchor = "left"
+depth = "behind"
+displays = []
+flip_x = false
+flip_y = false
+opacity = 1.0
+rotation = 0.0
+scale = 1.0
+x = 0.17895834147930145
+y = 0.0553639717400074
+
+[[desktop.widgets.items]]
+card = "wave"
+enabled = false
+id = "card-3"
+kind = "card"
+
+[desktop.widgets.items.options]
+glow = true
+height = 140.0
+opacity = 0.8500000238418579
+
+[desktop.widgets.items.place]
+anchor = "bottom"
+depth = "behind"
+displays = []
+flip_x = false
+flip_y = false
+opacity = 1.0
+rotation = 0.0
+scale = 1.0
+x = 0.0
+y = 0.0
+
+[displays]
+auto_profiles = true
+profiles = []
+recent_profiles = []
+revert_seconds = 15
+
+[displays.brightness]
+ddc = true
+min_percent = 1
+sync_all = false
+
+[displays.soft_brightness]
+enabled = false
+
+[displays.surfaces.dock]
+outputs = []
+show_on = "all"
+
+[displays.surfaces.notifications]
+outputs = []
+show_on = "all"
+
+[displays.surfaces.osd]
+outputs = []
+show_on = "all"
+
+[displays.surfaces.sidebar_hover]
+outputs = []
+show_on = "all"
+
+[displays.surfaces.wallpaper]
+outputs = []
+show_on = "all"
+
+[dock]
+alignment = "center"
+auto_hide = "never"
+auto_squircle = true
+badges = true
+border_color = "accent"
+border_custom = "#ffffff"
+border_opacity = 1.0
+border_width = 0.0
+bounce_on_attention = true
+bounce_on_launch = true
+bounce_only_music = false
+click_behavior = "focus-cycle"
+displays = "all"
+fan_items = 12
+gloss = 0.6299999952316284
+hide_delay_ms = 450
+hide_speed = 1.0
+hover_lift = 0.0
+icon_size = 56.0
+inactive_opacity = 0.8199999928474426
+indicator = "glow"
+isolate_displays = false
+magnification = true
+magnify = 1.5499999523162842
+magnify_spread = 2.200000047683716
+margin = 12.0
+material = "liquid"
+max_apps = 0
+media_chip = false
+minimize_to_app = true
+monitors = []
+notification_badges = true
+opacity = 0.28999999165534973
+overlay = false
+padding = 10.0
+pinned = [
+    "@launcher",
+    "org.gnome.Nautilus",
+    "firefox",
+    "com.mitchellh.ghostty",
+    "dev.zed.Zed",
+]
+pins_version = 1
+position = "bottom"
+progress_badges = true
+radius = 33.0
+recent_count = 3
+refraction = 0.47999998927116394
+reserve_space = true
+rim = true
+separator = true
+separator_style = "space"
+shadow = true
+share_bar_edge = false
+show_delay_ms = 120
+show_recent = true
+show_running = true
+spacing = 4.0
+spring_feel = "fluid"
+stack_items = 15
+stack_names = true
+tint = 0.11999999731779099
+tooltip_delay_ms = 0
+tooltip_style = "material"
+tooltips = true
+trash = true
+
+[dock.applications]
+enabled = true
+icon_size = 72.0
+order = "name"
+view = "grid"
+
+[dock.grain]
+amount = 0.04500000178813934
+contrast = 1.0
+scale = 1.0
+seed = 0
+style = "none"
+tint = "surface"
+
+[dock.motion]
+attention = "pulse"
+hover = "lift"
+indicator = "fade"
+items = "fade"
+launch = "pulse"
+minimize = "pulse"
+reveal = "fade"
+
+[[dock.stacks]]
+display = "stack"
+path = "~/Downloads"
+sort = "date-added"
+view = "auto"
+
+[edges]
+dwell_ms = 140
+launcher_bottom = true
+session_right = true
+
+[font_library]
+online = false
+sources = []
+
+[general]
+auth_dialog_width = 440.0
+auto_restart = true
+clock_24h = true
+keepassxc_ask_at_login = false
+keepassxc_prompt = true
+keyring_prompt = true
+locale = "auto"
+lock_screen = true
+offline = false
+osd = true
+osd_position = "bottom"
+polkit_agent = true
+units = "metric"
+week_start = "monday"
+
+[grain.bars]
+amount = 0.03500000014901161
+contrast = 1.0
+scale = 1.0
+seed = 0
+style = "none"
+tint = "surface"
+
+[grain.cards]
+amount = 0.03500000014901161
+contrast = 1.0
+scale = 1.0
+seed = 0
+style = "none"
+tint = "surface"
+
+[grain.launcher]
+amount = 0.03500000014901161
+contrast = 1.0
+scale = 1.0
+seed = 0
+style = "none"
+tint = "surface"
+
+[grain.panels]
+amount = 0.03500000014901161
+contrast = 1.0
+scale = 1.0
+seed = 0
+style = "none"
+tint = "surface"
+
+[grain.studio]
+amount = 0.03500000014901161
+contrast = 1.0
+scale = 1.0
+seed = 0
+style = "none"
+tint = "neutral"
+
+[hooks]
+enabled = true
+rules = []
+timeout_s = 30
+
+[hooks.template_post]
+
+[hot_corners]
+delay_ms = 120
+enabled = false
+over_fullscreen = false
+size = 3.0
+
+[hot_corners.bottom_left]
+action = "none"
+command = ""
+
+[hot_corners.bottom_right]
+action = "none"
+command = ""
+
+[hot_corners.top_left]
+action = "overview"
+command = ""
+
+[hot_corners.top_right]
+action = "none"
+command = ""
+
+[idle]
+behaviors = []
+enabled = false
+fade_s = 8
+lock_at_startup = false
+lock_before_sleep = true
+lock_grace_s = 0
+lock_on_lid_close = false
+locked_screen_off_s = 60
+respect_media = true
+suspend_mode = "suspend"
+
+[idle.ac]
+lock_s = 600
+screen_off_s = 900
+suspend_s = 0
+
+[idle.battery]
+lock_s = 300
+screen_off_s = 360
+suspend_s = 900
+
+[integrations]
+alacritty = true
+btop = false
+cava = false
+compositor_borders = true
+con = false
+firefox = true
+foot = true
+fuzzel = false
+ghostty = false
+gtk4 = true
+helix = false
+kde = true
+kitty = true
+kvantum = true
+kvantum_apply = false
+neovim = false
+qt6 = true
+spicetify = false
+tmux = false
+version = 1
+vesktop = false
+wezterm = false
+zed = false
+zellij = false
+
+[integrations.app_themes]
+enabled = [
+    "community:antigravity",
+    "community:cachyos-pi",
+    "community:fastfetch",
+    "official:umbriel",
+    "official:qt",
+    "official:luciole",
+    "official:kcolorscheme",
+    "official:gtk4",
+    "official:kitty",
+    "official:gtk3",
+    "official:btop",
+    "official:alacritty",
+    "community:zed",
+    "community:sublime-text",
+    "community:chromium-based",
+    "community:micro",
+]
+run_hooks = true
+
+[integrations.app_themes.approved]
+"community:antigravity" = "63de3627462feea39df2adeb9b48fff4d0f15eadcca05d2042be3796fe7fd83d"
+"community:cachyos-pi" = "d2d263100c8d6d61b506732031243f5e30750edfc2dcb833fcc9bfa4c149a29f"
+"community:chromium-based" = "bf5173e05dde8afede01416083e93f680613948727bf9de8a3b148198870beff"
+"community:fastfetch" = "b45f4eda33ccf46a8be0c8cb9711a54f9679a1dd0ffb2ea6cd797fdc7589bc7e"
+"community:micro" = "9bc780232be0a5f3b7409ca1754c06608983442f01880d23c57cedf2537ec89c"
+"community:sublime-text" = "9916ceb1dbbe68b0faaee65d39fe2e92186d0122a13078491680621c476349d0"
+"community:zed" = "2b094babbe4aa13dd036261d66b60601d4b8075a2b81bed3b9a0460724831a80"
+"official:alacritty" = "fba5f1e221c6476187b9e47b45c05a8b2e25bfabaa66ff9f5d44c732753aca7b"
+"official:btop" = "d6af826d3cf43442065edcd6eb291283b57905b2b64339cf0294c1275fbb90dc"
+"official:gtk3" = "773d62871effae41bdcd373d5e1b52735e21c641cbdaa9536ae9d9a46a5a22cb"
+"official:gtk4" = "c19670504cf74fca2709cdc82b4e8f9ec76594984880f5f2d1d67b16b25f5f87"
+"official:kcolorscheme" = "18b7a3ad0ab7d8c584f84612a6f9b85f6f6530bce7bfe67caf4337fc90c77e84"
+"official:kitty" = "dd89ebf4a9d7d13890645f78c4fd1d04c3c06597391405b933d267c5f5f77f79"
+"official:luciole" = "fa453ea829e5d8c782b7c16ea67f94411ef064420101545cbc702abe54c19a1d"
+"official:qt" = "b69721a1c6d5bd17e90516197d939010d23485b8fbd41c365c90574b236e81f2"
+"official:umbriel" = "63a5c1f0f7d009cf80b2ac8368fbe70a6aa48cfc1354ba365878d5d2156c8bfb"
+
+[integrations.app_themes.custom_colors]
+
+[[integrations.app_themes.sources]]
+directory_url = ""
+files_url = "https://api.noctalia.dev/templates/{app}/{file}"
+id = "community"
+index_url = "https://api.noctalia.dev/templates"
+kind = "index"
+name = "Community templates"
+
+[[integrations.app_themes.sources]]
+directory_url = "https://api.github.com/repos/noctalia-dev/noctalia/contents/assets/templates/{app}"
+files_url = "https://raw.githubusercontent.com/noctalia-dev/noctalia/main/assets/templates/{app}/{file}"
+id = "official"
+index_url = "https://raw.githubusercontent.com/noctalia-dev/noctalia/main/assets/templates/builtin.toml"
+kind = "manifest"
+name = "Official templates"
+
+[integrations.app_themes.user]
+
+[launcher]
+app_synonyms = true
+enabled = true
+hidden = []
+max_results = 7
+pinned = []
+
+[launcher.agent]
+debounce_ms = 180
+enabled = false
+engine = "function-gemma"
+
+[[launcher.commands]]
+action = "url:https://duckduckgo.com/?q={query}"
+description = ""
+icon = "search"
+title = "Search the web"
+trigger = "g"
+
+[[launcher.commands]]
+action = "url:https://www.youtube.com/results?search_query={query}"
+description = ""
+icon = "play"
+title = "Search YouTube"
+trigger = "yt"
+
+[[launcher.commands]]
+action = "url:https://en.wikipedia.org/w/index.php?search={query}"
+description = ""
+icon = "note"
+title = "Search Wikipedia"
+trigger = "wiki"
+
+[[launcher.commands]]
+action = "url:https://github.com/search?q={query}"
+description = ""
+icon = "grid"
+title = "Search GitHub"
+trigger = "gh"
+
+[[launcher.commands]]
+action = "mandara:todo add {query}"
+description = ""
+icon = "list-check"
+title = "Add a to-do"
+trigger = "todo"
+
+[[launcher.commands]]
+action = "mandara:notes add {query}"
+description = ""
+icon = "note"
+title = "New note"
+trigger = "note"
+
+[launcher.file_engine]
+enabled = true
+start = false
+
+[launcher.launch]
+auto_paste = false
+running_apps = "launch"
+systemd_scope = false
+terminal = ""
+wrapper = ""
+
+[launcher.look]
+align_to_button = true
+app_actions = true
+beacon_top = 0.23999999463558197
+beacon_width = 680.0
+center_height = 660.0
+center_width = 880.0
+compact = false
+dim = 0.20000000298023224
+grid_categories = true
+grid_columns = 8
+grid_icon_size = 56.0
+group_results = false
+height = 560.0
+hints = false
+ignore_mouse = false
+layout = "grid"
+origin_badges = true
+position = "center"
+remember_query = false
+search_position = "top"
+style = "classic"
+type_in_overview = false
+width = 600.0
+
+[launcher.overrides]
+
+[launcher.providers.actions]
+enabled = true
+global = true
+prefix = ">"
+
+[launcher.providers.clipboard]
+enabled = true
+global = false
+prefix = "#"
+
+[launcher.providers.emoji]
+enabled = true
+global = false
+prefix = ":"
+
+[launcher.providers.files]
+enabled = true
+global = false
+prefix = "~"
+
+[launcher.providers.universe]
+enabled = true
+global = true
+prefix = "&"
+
+[launcher.providers.wallpapers]
+enabled = true
+global = false
+prefix = "*"
+
+[launcher.providers.windows]
+enabled = true
+global = true
+prefix = "@"
+
+[[launcher.skills]]
+description = "Do not disturb on and a Pomodoro started"
+icon = "timer"
+name = "Focus"
+steps = [
+    "notifications dnd on",
+    "pomodoro start",
+]
+
+[[launcher.skills]]
+description = "Do not disturb off, timer reset, dark appearance"
+icon = "moon"
+name = "Wind down"
+steps = [
+    "notifications dnd off",
+    "pomodoro reset",
+    "theme mode dark",
+]
+
+[launcher.usage]
+half_life_days = 14.0
+recent_count = 6
+sort = true
+track = true
+
+[location]
+latitude = "<redacted>"
+longitude = "<redacted>"
+mode = "ip"
+name = "Castelar"
+shared = true
+timezone = "America/Argentina/Buenos_Aires"
+
+[lock]
+avatar_shape = "squircle"
+background = "wallpaper"
+biometric_trigger = "off"
+blank_other_outputs = false
+blur = 10.0
+clock_color = "gradient"
+clock_scale = 1.2999999523162842
+clock_style = "classic"
+design = "mandara"
+dim = 0.18000000715255737
+field_style = "glass"
+field_width = 340.0
+greeting = ""
+look_version = 1
+low_battery_percent = 15
+password_shape_ms = 500
+password_symbols = "shapes-to-dots"
+prompt_text = ""
+show_avatar = true
+show_battery = true
+show_date = true
+show_media = true
+show_notifications = true
+show_weather = false
+vignette = 0.0
+
+[lock.widgets]
+items = []
+units = "metric"
+version = 2
+
+[looks]
+active = "mulberry-solstice"
+fonts_version = 1
+hidden = []
+hidden_themes = []
+keep_components = false
+mirrored = false
+plugins_enabled = ["notes"]
+print = "273b8e51bd703716"
+wallpaper_colors = false
+whole_desktop = true
+widgets_tracked = true
+
+[[looks.settings]]
+path = "dock.border_color"
+set = "accent"
+was = "accent"
+
+[[looks.settings]]
+path = "dock.border_opacity"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "dock.border_width"
+set = 0.0
+was = 0.0
+
+[[looks.settings]]
+path = "dock.gloss"
+set = 0.6299999952316284
+was = 0.6000000238418579
+
+[[looks.settings]]
+path = "dock.grain.amount"
+set = 0.04500000178813934
+was = 0.04500000178813934
+
+[[looks.settings]]
+path = "dock.grain.contrast"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "dock.grain.scale"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "dock.grain.seed"
+set = 0
+was = 0
+
+[[looks.settings]]
+path = "dock.grain.style"
+set = "film"
+was = "film"
+
+[[looks.settings]]
+path = "dock.grain.tint"
+set = "surface"
+was = "surface"
+
+[[looks.settings]]
+path = "dock.hover_lift"
+set = 0.0
+was = 6.0
+
+[[looks.settings]]
+path = "dock.inactive_opacity"
+set = 0.8199999928474426
+was = 0.8199999928474426
+
+[[looks.settings]]
+path = "dock.indicator"
+set = "glow"
+was = "dots"
+
+[[looks.settings]]
+path = "dock.margin"
+set = 12.0
+was = 8.0
+
+[[looks.settings]]
+path = "dock.material"
+set = "liquid"
+was = "classic"
+
+[[looks.settings]]
+path = "dock.motion.attention"
+set = "pulse"
+was = "bounce"
+
+[[looks.settings]]
+path = "dock.motion.hover"
+set = "lift"
+was = "none"
+
+[[looks.settings]]
+path = "dock.motion.indicator"
+set = "fade"
+was = "spring"
+
+[[looks.settings]]
+path = "dock.motion.items"
+set = "fade"
+was = "spring"
+
+[[looks.settings]]
+path = "dock.motion.launch"
+set = "pulse"
+was = "bounce"
+
+[[looks.settings]]
+path = "dock.motion.minimize"
+set = "pulse"
+was = "dip"
+
+[[looks.settings]]
+path = "dock.motion.reveal"
+set = "fade"
+was = "slide"
+
+[[looks.settings]]
+path = "dock.opacity"
+set = 0.28999999165534973
+was = 1.0
+
+[[looks.settings]]
+path = "dock.padding"
+set = 10.0
+was = 8.0
+
+[[looks.settings]]
+path = "dock.radius"
+set = 33.0
+was = 22.0
+
+[[looks.settings]]
+path = "dock.refraction"
+set = 0.47999998927116394
+was = 0.5
+
+[[looks.settings]]
+path = "dock.rim"
+set = true
+was = true
+
+[[looks.settings]]
+path = "dock.separator_style"
+set = "space"
+was = "line"
+
+[[looks.settings]]
+path = "dock.shadow"
+set = true
+was = true
+
+[[looks.settings]]
+path = "dock.share_bar_edge"
+set = false
+was = false
+
+[[looks.settings]]
+path = "dock.spacing"
+set = 4.0
+was = 6.0
+
+[[looks.settings]]
+path = "dock.spring_feel"
+set = "fluid"
+was = "crisp"
+
+[[looks.settings]]
+path = "dock.tint"
+set = 0.119999997317791
+was = 0.0
+
+[[looks.settings]]
+path = "dock.tooltip_style"
+set = "material"
+was = "pill"
+
+[[looks.settings]]
+path = "motion.choreography.entrance"
+set = "drift"
+was = "anchor"
+
+[[looks.settings]]
+path = "motion.choreography.parallax"
+set = 0.800000011920929
+was = 0.0
+
+[[looks.settings]]
+path = "motion.choreography.stagger"
+set = 0.20000000298023224
+was = 0.0
+
+[[looks.settings]]
+path = "motion.damping"
+set = 35.0
+was = 24.0
+
+[[looks.settings]]
+path = "motion.mass"
+set = 1.5
+was = 1.0
+
+[[looks.settings]]
+path = "motion.speed"
+set = 0.8999999761581421
+was = 1.2000000476837158
+
+[[looks.settings]]
+path = "launcher.look.center_height"
+set = 660.0
+was = 640.0
+
+[[looks.settings]]
+path = "launcher.look.center_width"
+set = 880.0
+was = 720.0
+
+[[looks.settings]]
+path = "launcher.look.dim"
+set = 0.20000000298023224
+was = 0.0
+
+[[looks.settings]]
+path = "launcher.look.grid_columns"
+set = 8
+was = 6
+
+[[looks.settings]]
+path = "launcher.look.grid_icon_size"
+set = 56.0
+was = 48.0
+
+[[looks.settings]]
+path = "launcher.look.layout"
+set = "grid"
+was = "list"
+
+[[looks.settings]]
+path = "launcher.look.position"
+set = "center"
+was = "bottom-center"
+
+[[looks.settings]]
+path = "launcher.look.search_position"
+set = "top"
+was = "auto"
+
+[[looks.settings]]
+path = "panels.gap"
+set = 8.0
+was = 10.0
+
+[[looks.settings]]
+path = "panels.anchor"
+set = "pill"
+was = "pill"
+
+[[looks.settings]]
+path = "panels.opacity"
+set = 0.7200000286102295
+was = 1.0
+
+[[looks.settings]]
+path = "panels.shadow_strength"
+set = 0.9399999976158142
+was = 1.0
+
+[[looks.settings]]
+path = "panels.animation"
+set = "morph"
+was = "morph"
+
+[[looks.settings]]
+path = "panels.surface_blur"
+set = "frost"
+was = "solid"
+
+[[looks.settings]]
+path = "panels.blur_intensity"
+set = 22.0
+was = 9.0
+
+[[looks.settings]]
+path = "panels.menu_translucent"
+set = true
+was = true
+
+[[looks.settings]]
+path = "panels.menu_opacity"
+set = 0.7200000286102295
+was = 0.6200000047683716
+
+[[looks.settings]]
+path = "panels.menu_rail"
+set = "full"
+was = "compact"
+
+[[looks.settings]]
+path = "panels.menu_rail_height"
+set = "stretch"
+was = "hug"
+
+[[looks.settings]]
+path = "panels.menu_patterns"
+set = false
+was = true
+
+[[looks.settings]]
+path = "panels.menu_tile_surface"
+set = "glass"
+was = "flat"
+
+[[looks.settings]]
+path = "panels.menu_tile_shadow"
+set = 0.0
+was = 0.0
+
+[[looks.settings]]
+path = "sidebar.look.attach"
+set = "floating"
+was = "flush"
+
+[[looks.settings]]
+path = "sidebar.look.card_padding"
+set = 14.0
+was = 14.0
+
+[[looks.settings]]
+path = "sidebar.look.card_radius"
+set = 22.0
+was = 18.0
+
+[[looks.settings]]
+path = "sidebar.look.card_spacing"
+set = 12.0
+was = 12.0
+
+[[looks.settings]]
+path = "sidebar.look.header"
+set = "regular"
+was = "regular"
+
+[[looks.settings]]
+path = "sidebar.look.margin"
+set = 8.0
+was = 8.0
+
+[[looks.settings]]
+path = "sidebar.look.opacity"
+set = 0.7200000286102295
+was = 1.0
+
+[[looks.settings]]
+path = "sidebar.look.radius"
+set = 34.0
+was = 26.0
+
+[[looks.settings]]
+path = "sidebar.look.spring.custom"
+set = false
+was = false
+
+[[looks.settings]]
+path = "sidebar.look.spring.damping"
+set = 25.0
+was = 25.0
+
+[[looks.settings]]
+path = "sidebar.look.spring.stiffness"
+set = 260.0
+was = 260.0
+
+[[looks.settings]]
+path = "sidebar.look.tab_position"
+set = "top"
+was = "top"
+
+[[looks.settings]]
+path = "grain.cards.amount"
+set = 0.03500000014901161
+was = 0.03500000014901161
+
+[[looks.settings]]
+path = "grain.cards.contrast"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "grain.cards.scale"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "grain.cards.seed"
+set = 0
+was = 0
+
+[[looks.settings]]
+path = "grain.cards.style"
+set = "film"
+was = "film"
+
+[[looks.settings]]
+path = "grain.cards.tint"
+set = "surface"
+was = "neutral"
+
+[[looks.settings]]
+path = "grain.bars.amount"
+set = 0.03500000014901161
+was = 0.03500000014901161
+
+[[looks.settings]]
+path = "grain.bars.contrast"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "grain.bars.scale"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "grain.bars.seed"
+set = 0
+was = 0
+
+[[looks.settings]]
+path = "grain.bars.style"
+set = "film"
+was = "film"
+
+[[looks.settings]]
+path = "grain.bars.tint"
+set = "surface"
+was = "neutral"
+
+[[looks.settings]]
+path = "grain.launcher.amount"
+set = 0.03500000014901161
+was = 0.03500000014901161
+
+[[looks.settings]]
+path = "grain.launcher.contrast"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "grain.launcher.scale"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "grain.launcher.seed"
+set = 0
+was = 0
+
+[[looks.settings]]
+path = "grain.launcher.style"
+set = "film"
+was = "film"
+
+[[looks.settings]]
+path = "grain.launcher.tint"
+set = "surface"
+was = "neutral"
+
+[[looks.settings]]
+path = "grain.panels.amount"
+set = 0.03500000014901161
+was = 0.03500000014901161
+
+[[looks.settings]]
+path = "grain.panels.contrast"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "grain.panels.scale"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "grain.panels.seed"
+set = 0
+was = 0
+
+[[looks.settings]]
+path = "grain.panels.style"
+set = "film"
+was = "film"
+
+[[looks.settings]]
+path = "grain.panels.tint"
+set = "surface"
+was = "neutral"
+
+[[looks.settings]]
+path = "osd.opacity"
+set = 0.7200000286102295
+was = 1.0
+
+[[looks.settings]]
+path = "switcher.style"
+set = "carousel"
+was = "carousel"
+
+[[looks.settings]]
+path = "session_menu.style"
+set = "grid"
+was = "dock"
+
+[[looks.settings]]
+path = "session_menu.position"
+set = "side"
+was = "side"
+
+[[looks.settings]]
+path = "session_menu.cards_layout"
+set = "column"
+was = "row"
+
+[[looks.settings]]
+path = "screen_corners.enabled"
+set = false
+was = true
+
+[[looks.settings]]
+path = "screen_corners.radius"
+set = 28.0
+was = 14.0
+
+[[looks.settings]]
+path = "notifications.opacity"
+set = 0.800000011920929
+was = 1.0
+
+[[looks.settings]]
+path = "notifications.compact"
+set = false
+was = false
+
+[[looks.settings]]
+path = "notifications.joined"
+set = false
+was = false
+
+[[looks.settings]]
+path = "notifications.progress_bar"
+set = false
+was = true
+
+[[looks.settings]]
+path = "appearance.bar_icons"
+set = "color"
+was = "monochrome"
+
+[[looks.settings]]
+path = "appearance.app_icon_shape"
+set = "original"
+was = "squircle"
+
+[[looks.settings]]
+path = "lock.clock_style"
+set = "classic"
+was = "classic"
+
+[[looks.settings]]
+path = "lock.clock_scale"
+set = 1.2999999523162842
+was = 1.0
+
+[[looks.settings]]
+path = "lock.clock_color"
+set = "gradient"
+was = "surface"
+
+[[looks.settings]]
+path = "lock.blur"
+set = 10.0
+was = 10.0
+
+[[looks.settings]]
+path = "lock.dim"
+set = 0.18000000715255737
+was = 0.18000000715255737
+
+[[looks.settings]]
+path = "lock.vignette"
+set = 0.0
+was = 0.0
+
+[[looks.settings]]
+path = "lock.field_style"
+set = "glass"
+was = "glass"
+
+[[looks.settings]]
+path = "lock.avatar_shape"
+set = "squircle"
+was = "circle"
+
+[[looks.settings]]
+path = "desktop.menu.style"
+set = "classic"
+was = "ring"
+
+[[looks.settings]]
+path = "desktop.menu.labels"
+set = "around"
+was = "hub"
+
+[[looks.settings]]
+path = "desktop.menu.animation"
+set = "follow"
+was = "follow"
+
+[[looks.settings]]
+path = "wallpaper.transition"
+set = "fade"
+was = "fade"
+
+[[looks.settings]]
+path = "wallpaper.picker_style"
+set = "rays"
+was = "slices"
+
+[[looks.settings]]
+path = "bars.main.capsule_fill"
+set = "container"
+was = "soft"
+
+[[looks.settings]]
+path = "bars.main.capsule_outline"
+set = false
+was = false
+
+[[looks.settings]]
+path = "bars.main.floating_frame"
+set = false
+was = false
+
+[[looks.settings]]
+path = "bars.main.icon_fill"
+set = "match"
+was = "match"
+
+[[looks.settings]]
+path = "bars.main.icon_shape"
+set = "match"
+was = "match"
+
+[[looks.settings]]
+path = "bars.main.item_capsules"
+set = false
+was = false
+
+[[looks.settings]]
+path = "bars.main.item_shape"
+set = "capsule"
+was = "capsule"
+
+[[looks.settings]]
+path = "bars.main.pill_rows"
+set = "single"
+was = "single"
+
+[[looks.settings]]
+path = "bars.main.rim_intensity"
+set = 0.8199999928474426
+was = 1.0
+
+[[looks.settings]]
+path = "bars.main.rim_width"
+set = 1.0
+was = 1.0
+
+[[looks.settings]]
+path = "bars.main.separator"
+set = "none"
+was = "none"
+
+[[looks.settings]]
+path = "bars.main.shadow"
+set = true
+was = false
+
+[[looks.settings]]
+path = "bars.main.tint"
+set = 0.07999999821186066
+was = 0.0
+
+[[looks.settings]]
+path = "style.button_design"
+set = "glass"
+was = "classic"
+
+[[looks.settings]]
+path = "style.card_style"
+set = "raised"
+was = "tonal"
+
+[[looks.settings]]
+path = "style.input_design"
+set = "pill"
+was = "classic"
+
+[[looks.settings]]
+path = "style.progress_design"
+set = "rail"
+was = "classic"
+
+[[looks.settings]]
+path = "style.radius_scale"
+set = 1.5499999523162842
+was = 1.2999999523162842
+
+[[looks.settings]]
+path = "style.slider_design"
+set = "pill"
+was = "classic"
+
+[[looks.settings]]
+path = "style.surface_corners"
+set = "squircle"
+was = "rounded"
+
+[[looks.settings]]
+path = "style.toggle_design"
+set = "round"
+was = "classic"
+
+[[looks.settings]]
+path = "typography.display_font"
+set = "JetBrains Mono"
+was = "Alexandria"
+
+[[looks.widgets]]
+at = "Center 0 0"
+id = "decoration-1"
+print = "d7d5dd2eb70b1676"
+
+[[looks.widgets]]
+at = "Center 0 0"
+id = "clock-1"
+print = "692fc4f31c8207a1"
+
+[[looks.widgets]]
+at = "BottomRight -0.03 -0.05"
+id = "card-1"
+print = "a29bb253f79d9417"
+
+[[looks.widgets]]
+at = "TopRight -0.03 0.08"
+id = "date-1"
+print = "5ab3baa8c927206b"
+
+[[looks.widgets]]
+at = "BottomLeft 0.03 -0.05"
+id = "card-2"
+print = "fbe521c01c910183"
+
+[media]
+follow_playing = true
+ignore_players = []
+
+[motion]
+damping = 35.0
+follow_system = false
+intensity = 1.0
+mass = 1.5
+preset_desktop = true
+preset_windows = false
+presets_version = 1
+reduce_motion = false
+speed = 0.8999999761581421
+stiffness = 280.0
+
+[motion.choreography]
+entrance = "drift"
+parallax = 0.800000011920929
+stagger = 0.20000000298023224
+stretch = 0.0
+
+[motion.surfaces]
+bar = 1.0
+dock = 1.0
+launcher = 1.0
+notifications = 1.0
+osd = 1.0
+panels = 1.0
+sidebar = 1.0
+
+[network]
+hotspot_band = "auto"
+hotspot_ssid = ""
+secret_agent = true
+vpn_notifications = true
+
+[night_light]
+brightness = 1.0
+day_temperature = 6500
+enabled = false
+end = "07:00"
+excluded_apps = []
+gamma = 1.0
+night_temperature = 4000
+pause_fullscreen = false
+schedule = "sun"
+start = "20:00"
+transition_minutes = 30
+
+[notifications]
+click_action = true
+compact = false
+daemon = true
+dedupe = true
+dnd_allow_critical = true
+dnd_fullscreen = false
+dnd_screen_share = true
+dnd_watch_screen_share = false
+history = true
+history_low = true
+history_max = 200
+history_max_age_hours = 0
+history_swipe = true
+history_swipe_px = 120.0
+joined = false
+keep_dismissed = false
+markup = true
+max_visible = 4
+min_urgency = "low"
+opacity = 0.800000011920929
+over_fullscreen = false
+pause_on_hover = true
+position = "top-right"
+privacy = false
+progress_bar = false
+quiet_from = "22:00"
+quiet_hours = false
+quiet_to = "07:00"
+respect_app_timeout = true
+rules = []
+scale = 1.0
+show_actions = true
+show_app_name = true
+timeout_critical = 0.0
+timeout_low = 4.0
+timeout_normal = 6.0
+width = 380.0
+
+[osd]
+hide_plasma = false
+hold_ms = 1500
+offset_x = 0.0
+offset_y = 0.0
+opacity = 0.7200000286102295
+scale = 1.0
+show_value = true
+
+[osd.kinds]
+brightness = true
+custom = true
+do_not_disturb = true
+keyboard_backlight = true
+keyboard_layout = true
+lock_keys = true
+media = false
+microphone = true
+night_light = true
+output_device = true
+power_profile = true
+privacy = true
+volume = true
+
+[panels]
+anchor = "pill"
+animation = "morph"
+blur_intensity = 22.0
+floating = []
+gap = 8.0
+leave_delay_ms = 320
+max_height = 0.9200000166893005
+menu_calligraphy = false
+menu_opacity = 0.7200000286102295
+menu_patterns = false
+menu_rail = "full"
+menu_rail_height = "stretch"
+menu_tile_shadow = 0.0
+menu_tile_surface = "glass"
+menu_translucent = true
+opacity = 0.7200000286102295
+remember_floating = true
+shadow_strength = 0.9399999976158142
+surface_blur = "frost"
+toast_ms = 4000
+width_scale = 1.0
+
+[panels.spring]
+custom = false
+damping = 23.0
+stiffness = 300.0
+
+[plugins]
+defaults_version = 1
+disabled = []
+enabled = [
+    "sound-themes",
+    "cursors",
+    "icon-themes",
+    "notes",
+    "wallpaper-generator",
+    "clipboard",
+    "privacy",
+]
+
+[plugins.settings.screenshot]
+ocr_language = "latin"
+
+[plugins.settings.wallpaper-generator]
+size = "1080p"
+
+[plugins.settings.wallpaper-generator.recipe]
+light = false
+seed = "004d414e44415241"
+style = "aurora"
+version = 1
+
+[plugins.settings.wallpaper-generator.recipe.palette]
+theme = [
+    "#1b1017",
+    "#32262e",
+    "#840075",
+    "#fface8",
+    "#ecb8ce",
+    "#feb2c2",
+    "#ffb6cc",
+]
+
+[plugins.settings.wallpaper-generator.recipe.params]
+
+[plugins.switch_offs]
+bluetooth = 1798385367581256
+breaks = 1798413336632373
+dock = 1798637389274731
+wallpaper-generator = 1798413152664286
+
+[power]
+action_delay_s = 60
+action_percent = 4
+charging_pulse = true
+critical_action = "suspend"
+critical_alert = "both"
+critical_percent = 8
+critical_pulse = true
+low_alert = "both"
+low_percent = 20
+notify_full = false
+panel_style = "classic"
+peripheral_alerts = true
+peripheral_low_percent = 15
+saver_at_low = false
+
+[power.device_thresholds]
+
+[privacy]
+camera = true
+camera_poll_s = 3
+ignore_camera = []
+ignore_microphone = []
+ignore_screen_share = []
+indicators = true
+microphone = true
+screen_share = true
+
+[screen_corners]
+bottom_left = true
+bottom_right = true
+enabled = false
+hide_between_displays = false
+radius = 28.0
+top_left = true
+top_right = true
+
+[screen_time]
+daily_limit_min = 0
+exclude = []
+idle_minutes = 5
+retention_days = 90
+track = true
+
+[screen_time.app_limits]
+
+[session_menu]
+cards_layout = "column"
+default_action = "lock"
+grid_columns = 3
+hold_ms = 900
+hold_to_confirm = false
+position = "side"
+show_shortcuts = true
+style = "grid"
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = true
+icon = ""
+kind = "lock"
+label = ""
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = true
+icon = ""
+kind = "logout"
+label = ""
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = true
+icon = ""
+kind = "suspend"
+label = ""
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = true
+icon = ""
+kind = "reboot"
+label = ""
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = true
+icon = ""
+kind = "shutdown"
+label = ""
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = false
+icon = ""
+kind = "hibernate"
+label = ""
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = false
+icon = ""
+kind = "soft-reboot"
+label = ""
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = false
+icon = ""
+kind = "firmware"
+label = ""
+
+[[session_menu.entries]]
+boot_entry = ""
+command = ""
+enabled = false
+icon = ""
+kind = "restart-shell"
+label = ""
+
+[side_bars]
+align = "screen"
+chip_fill = 1.0
+chip_padding = 7.0
+chip_size = 34.0
+chip_spacing = 4.0
+chips = "icons"
+corner_radius = 16.0
+edge_gap = 6.0
+enabled = false
+flare_radius = 18.0
+glass = false
+hide_delay_ms = 600
+icon_shape = "match"
+joined = true
+opacity = 1.0
+reveal_delay_ms = 150
+rim = true
+rim_intensity = 1.0
+shadow = true
+shape = "pills"
+tint = 0.0
+width = 40.0
+
+[side_bars.left]
+accent = "theme"
+bottom = []
+enabled = true
+hidden_items = []
+middle = []
+pinned = true
+top = []
+
+[side_bars.right]
+accent = "theme"
+bottom = ["notifications"]
+enabled = true
+hidden_items = []
+middle = ["power"]
+pinned = true
+top = ["clock"]
+
+[sidebar]
+add_tab_button = true
+always_first_tab = false
+enabled = true
+hover_reveal = true
+mode = "float"
+notifications_tab = true
+side = "auto"
+unpinned_mode = "float"
+width = 392.0
+
+[sidebar.look]
+attach = "floating"
+card_padding = 14.0
+card_radius = 22.0
+card_spacing = 12.0
+header = "regular"
+margin = 8.0
+opacity = 0.7200000286102295
+radius = 34.0
+tab_position = "top"
+
+[sidebar.look.spring]
+custom = false
+damping = 25.0
+stiffness = 260.0
+
+[[sidebar.tabs]]
+cards = [
+    "quick-settings",
+    "weather",
+    "media",
+    "audio",
+    "resources",
+]
+icon = "grid"
+id = "overview"
+name = "Overview"
+
+[sounds]
+brightness_change = true
+charger = true
+complete = true
+desktop_sync = true
+devices = true
+enabled = false
+lock = true
+login = true
+mute_while_media = true
+notification = true
+notification_critical = true
+notification_low = true
+quiet_in_dnd = true
+screenshot = true
+theme = "Materia"
+trash = true
+volume = 0.6000000238418579
+volume_change = true
+
+[sounds.files]
+
+[style]
+backdrop_dim = 0.0
+borders = true
+button_design = "glass"
+card_style = "raised"
+chip_design = "classic"
+input_design = "pill"
+progress_design = "rail"
+radius_scale = 1.5499999523162842
+shadows = true
+slider_design = "pill"
+slider_handle = "line"
+slider_visualizer = "both"
+slider_visualizer_rate = "60fps"
+slider_visualizer_sensitivity = 1.0
+slider_visualizer_smoothing = 0.0
+slider_visualizer_style = "bars"
+surface_corners = "squircle"
+toggle_design = "round"
+
+[style.ink]
+bubbles = false
+outline = 0.0
+shadow = 0.0
+texture = "none"
+
+[switcher]
+all_outputs = true
+captions = true
+current_workspace = false
+enabled = true
+group_by_app = false
+group_by_workspace = false
+include_minimized = true
+max_columns = 6
+previews = true
+release_commits = true
+show_count = true
+style = "carousel"
+thumbnail_width = 236.0
+
+[theme]
+auto = "manual"
+dark_at = "19:00"
+desktop_colors = true
+light_at = "07:00"
+mode = "dark"
+sync_system = true
+transition_ms = 450
+
+[theme.adjustments]
+chroma_scale = 1.0
+flat_colors = false
+high_contrast = false
+hue_shift = 0.0
+lightness_shift = 0.0
+rim_intensity = 1.0
+
+[theme.source]
+color = "#ba56a5"
+kind = "seed"
+variant = "vibrant"
+
+[typography]
+arabic_font = "Alexandria"
+bar_font = ""
+display_font = "Inter Display"
+fallback_fonts = []
+lock_clock_font = ""
+lock_font = ""
+mono_font = "CaskaydiaCove Nerd Font Mono"
+panels_font = ""
+scale = 1.0499999523162842
+studio_font = ""
+ui_font = "Inter Display"
+weight = 600
+widgets_font = ""
+
+[typography.sync]
+browsers = true
+enabled = true
+fontconfig = true
+gtk = true
+kde = true
+qt = true
+
+[updates]
+check_interval_hours = 12
+plugins = true
+self_check = true
+
+[visualizers]
+fps = 30
+silence_s = 5
+
+[wallpaper]
+audio_ring = false
+clock_scale = 0.800000011920929
+clock_style = "classic"
+clock_x = 0.5
+clock_y = 0.5
+crossfade_ms = 700
+depth_effect = true
+desktop_clock = false
+directory = "~/Pictures/Wallpapers"
+enabled = true
+fill = "cover"
+fill_color = "#000000"
+match_colors = false
+path = "/home/array/Pictures/Wallpapers/Generated/aurora-001c48-1920x1080.png"
+picker = true
+picker_focus = 2.5999999046325684
+picker_names = true
+picker_size = 1.0
+picker_style = "rays"
+random_transition = false
+share_with_login = true
+show_date = true
+show_weather = true
+still_on_niri = false
+transition = "fade"
+transition_origin = "center"
+wallhaven_query = ""
+wallhaven_sorting = "toplist"
+
+[wallpaper.depth]
+auto_split = true
+mode = "hand-tuned"
+split = 0.5
+
+[wallpaper.sketch]
+draw_order = "subject"
+draw_share = 0.550000011920929
+fill_style = "bleed"
+glow = true
+ink = "accent"
+keep_outline = false
+line_width = 2.0
+
+[wallpaper.slideshow]
+dark_directory = ""
+directory = ""
+enabled = false
+from = "08:00"
+hours = false
+interval_minutes = 30
+light_directory = ""
+on_start = false
+order = "shuffle"
+pause_on_battery = false
+pause_on_fullscreen = true
+pause_when_locked = true
+per_display = false
+playlist = []
+source = "folder"
+subfolders = false
+transition = "desktop"
+transition_ms = 1200
+until = "22:00"
+
+[wallpaper.variants.monitors]
+
+[wallpaper.video]
+codec = "auto"
+decode = "auto"
+max_fps = 30
+pause_on_battery = true
+pause_when = "covered"
+still_frame = false
+
+[weather]
+enabled = true
+refresh_minutes = 30
+show_high_low_in_bar = false
+show_location_in_bar = false
+wind_unit = "auto"

@@ -1,0 +1,34 @@
+[accessibility]
+ui_scale = 1.0
+font_scale = 1.0
+
+[shell]
+font_family = "Inter"
+card_borders = false
+button_borders = false
+popup_borders = false
+settings_window_translucent = false
+
+[shell.shadow]
+direction = "down"
+alpha = 0.25
+
+[shell.panel]
+transparency_mode = "soft"           # Pure Material You tonal tint instead of glass
+borders = false                        # Separates cards & sheets via tone, not outlines
+control_center_placement = "floating"  # Detached Quick-Settings sheet under the bar
+list_item_background = true            # M3 pill rows in launcher & clipboard
+open_near_click_control_center = true
+open_near_click_wallpaper = true
+open_near_click_session = true
+
+[theme]
+# Use "wallpaper" + "expressive" for authentic Pixel Material You dynamic colors,
+# or keep source = "custom" with custom_palette = "GoogleGM3" for classic Google colors.
+source = "wallpaper"
+mode = "light"
+
+[wallpaper]
+fill_mode = "crop"
+transition = ["fade", "wipe"]
+transition_duration = 550

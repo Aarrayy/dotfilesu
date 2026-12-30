@@ -17,8 +17,8 @@ forceBreezeTheme=false
 
 [Window]
 autostartOnLogin=true
-height=1046
+height=1024
 noWindowAfterStarting=true
-width=960
+width=1900
 xdgGlobalShortcuts=true
 xdgGlobalShortcutsBound=true

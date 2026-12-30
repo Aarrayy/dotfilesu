@@ -1,0 +1,379 @@
+# Umbriel configuration — tuned for 21.5" 1920x1080 @ 60Hz
+#
+# Save to ~/.config/umbriel/config.toml. Most changes apply on save.
+# Validate edits with `umbriel config validate`.
+# Complete reference: https://docs.noctalia.dev/umbriel/
+
+# ==============================================================================
+# Includes
+# https://docs.noctalia.dev/umbriel/configuration/#include
+[include]
+files = [
+    "/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
+    "/usr/share/umbriel/effects/animation/squash/effect.toml",
+]
+
+[include.optional]
+files = ["noctalia.toml"]
+
+# ==============================================================================
+# General
+# https://docs.noctalia.dev/umbriel/configuration/#general
+[general]
+autostart = [
+    "noctalia",
+    "/usr/lib/pam_kwallet_init"
+]
+show_cheatsheet = false
+
+# ==============================================================================
+# Appearance
+# Tuned for 1080p (~102.5 PPI, scale = 1.0)
+# https://docs.noctalia.dev/umbriel/appearance/
+[appearance]
+border_width = 2        # Clean M3 primary focus ring around active window cards
+outer_border_width = 0  # Removes the macOS-style dark outer hairline
+corner_radius = 16      # Signature rounded M3 card corners
+
+[appearance.shadow]
+enabled = true
+softness = 22           # Wide, soft Material ambient elevation
+offset_x = 0
+offset_y = 6
+
+[colors]
+shadow = "#00000040"    # ~25% alpha (lighter than macOS; tonal contrast does the work)
+
+[colors.overview]
+background_tint = "#00000033"
+
+[colors.tab_bar]
+active_unfocused = "#d3e3fdFF"
+
+[appearance.blur]
+enabled = true
+client_requests = true
+optimized = true
+passes = 3              # Subtle background polish under tinted surfaces, not heavy glass
+radius = 6
+noise = 0.01
+brightness = 0.98
+contrast = 0.96
+saturation = 1.15
+
+[appearance.tab_bar]
+font = "Inter Medium 10"
+height = 26
+
+[appearance.title_bar]
+font = "Inter Medium 10"
+
+[layout]
+mode = "dwindle"
+extent_presets = [0.333, 0.5, 0.667]
+gap = 8                 # Gives 16px rounded window cards room to breathe
+
+[animation]
+enabled = true
+duration_ms = 260
+curve = "m3_decel"
+
+[animation.beziers]
+m3_decel = [0.05, 0.7, 0.1, 1.0] # Google M3 EmphasizedDecelerate
+m3_accel = [0.3, 0.0, 0.8, 0.15] # Google M3 EmphasizedAccelerate
+
+[animation.springs]
+m3_spatial = { damping = 0.86, stiffness = 620 } # Tactile M3 Expressive settle
+m3_effects = { damping = 1.0,  stiffness = 750 } # Zero-bounce for color & opacity
+
+[animation.windows_in]
+enabled = true
+style = "popin"
+scale = 0.90
+curve = "m3_decel"
+duration_ms = 260
+
+[animation.windows_out]
+enabled = true
+style = "popin"
+scale = 0.94
+curve = "m3_accel"
+duration_ms = 170
+
+[animation.windows_minimize]
+enabled = true
+scale = 0.75
+curve = "m3_accel"
+duration_ms = 180
+
+[animation.windows_move]
+enabled = true
+curve = "m3_spatial"
+effect = "squash"
+
+[animation.windows_resize]
+enabled = true
+curve = "m3_spatial"
+
+[animation.windows_drag]
+physics = true
+stiffness = 85.0
+damping = 11.5          # Slightly livelier M3 Expressive drag than macOS
+coupling = 140.0
+pointer_response = 1.2
+max_displacement_px = 60.0
+settle_after_pause_s = 0.25
+
+[animation.windows_opacity]
+enabled = true
+curve = "m3_effects"
+
+[animation.workspaces]
+enabled = true
+style = "reveal"
+effect = "workspace_wipe"
+curve = "m3_decel"
+duration_ms = 240
+
+[animation.overview]
+enabled = true
+curve = "m3_spatial"
+workspace_curve = "m3_spatial"
+
+[animation.scratchpad]
+enabled = true
+curve = "m3_spatial"
+dim = 0.55
+blur = false
+
+[animation.dialogs]
+enabled = true
+dim = 0.25
+
+[animation.border]
+enabled = true
+curve = "m3_effects"
+
+[animation.dim_unfocused]
+enabled = true
+dim = 0.10
+
+[animation.layers]
+enabled = false         # Kept off so Noctalia animates its own M3 surfaces cleanly
+
+# ==============================================================================
+# Input
+# https://docs.noctalia.dev/umbriel/input/
+[input.keyboard]
+numlock_toggle = true
+repeat_delay = 300
+
+[input.mouse]
+natural_scroll = false
+left_handed = false
+sensitivity = 0.0
+accel_profile = "flat"
+
+[input.focus]
+follows_mouse = "sloppy"
+
+# ==============================================================================
+# Keybinds
+# https://docs.noctalia.dev/umbriel/keybinds/
+# https://docs.noctalia.dev/umbriel/actions/
+[keybinds]
+
+# Applications and session
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Escape" = "session-quit"
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+
+# Media, volume and brightness keys routed through Noctalia
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Focus and movement
+"Mod+Left" = "window-focus-left"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Right" = "window-focus-right"
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-up"
+"Mod+L" = "window-focus-right"
+"Mod+F1" = "window-focus-next"
+"Mod+Shift+Left" = "column-move-left"
+"Mod+Shift+Down" = "window-move-down"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Right" = "column-move-right"
+
+# Window state and layout
+"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Ctrl+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+"Mod+Comma" = "window-consume-left"
+"Mod+Period" = "window-consume-right"
+"Mod+Ctrl+Comma" = "window-consume-from-left"
+"Mod+Ctrl+Period" = "window-consume-from-right"
+# Needs layout.mode = "dwindle".
+# "Mod+Alt+T" = "layout-toggle-split"
+"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Alt+Right" = "column-focus-tab-next"
+"Mod+Alt+Left" = "column-focus-tab-previous"
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
+"Mod+O" = { action = "overview-toggle", repeat = false }
+
+# Workspaces
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+Shift+1" = "window-move-to-workspace-silent --index 1"
+"Mod+Shift+2" = "window-move-to-workspace-silent --index 2"
+"Mod+Shift+3" = "window-move-to-workspace-silent --index 3"
+"Mod+Shift+4" = "window-move-to-workspace-silent --index 4"
+"Mod+Shift+5" = "window-move-to-workspace-silent --index 5"
+"Mod+Shift+6" = "window-move-to-workspace-silent --index 6"
+"Mod+Shift+7" = "window-move-to-workspace-silent --index 7"
+"Mod+Shift+8" = "window-move-to-workspace-silent --index 8"
+"Mod+Shift+9" = "window-move-to-workspace-silent --index 9"
+
+# Scratchpad
+"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+Space" = "scratchpad-toggle"
+"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
+"Mod+Tab" = "scratchpad-focus-next"
+"Mod+E" = { action = "spawn luciole", repeat = false }
+Pause = { action = "spawn systemctl suspend", repeat = false }
+"Mod+Insert" = { action = "spawn wlr-randr --output HDMI-A-1 --mode 1440x900@74.984Hz", repeat = false }
+"Mod+Home" = { action = "spawn wlr-randr --output HDMI-A-1 --mode 1920x1080@59.940Hz", repeat = false }
+Print = { action = "spawn noctalia msg screenshot-region --annotate --copy-to-clipboard --no-save-to-file", repeat = false }
+"Mod+Shift+S" = "spawn noctalia msg panel-toggle session"
+
+# Noctalia keybinds
+
+"Alt+Tab" = "spawn noctalia msg window-switcher hold"
+"Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
+
+# Window rules
+# Rules combine in order, with later values overriding earlier ones.
+# https://docs.noctalia.dev/umbriel/window-rules/
+
+[[window_rule]]
+blur = true
+blur_client_requests = true
+
+# Only floating windows overlap other windows, so use live blur only on them.
+[[window_rule]]
+match.is_floating = true
+blur_optimized = false
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
+default_floating = true
+default_floating_size_px = { width = 1020, height = 900 }
+
+[[window_rule]]
+match.app_id = "^kitty"
+default_floating = true
+default_floating_size = { height = 0.92, width = 0.92 }
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_position = { x = 20, y = 20, anchor = "bottom_right" }
+
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+[[window_rule]]
+match = { app_id = "^steam_app_fn$", title = "^Fortnite  $" }
+tearing = true
+
+[[window_rule]]
+match = { app_id = "^firefox-nightly$", title = "^Firefox Nightly$" }
+background_render = true
+
+[[window_rule]]
+match = { app_id = "^io\\.ente\\.auth$" }
+default_floating = true
+
+[[window_rule]]
+match = { app_id = "^brave-browser-nightly$" }
+background_render = true
+blur = true
+blur_client_requests = true
+
+# Optional: uncomment for subtle unfocused translucency instead of relying solely on dim_unfocused.
+# [[window_rule]]
+# match = { is_focused = false }
+# opacity = 0.93
+
+# ==============================================================================
+# Layer rules
+# https://docs.noctalia.dev/umbriel/layer-rules/
+
+# Bar and desktop widgets stay unblurred
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-.*|desktop-widget-.*)$"
+blur = false
+blur_popups = false
+
+# Overlays (launcher, panels, notifications, OSD, dock, window-switcher)
+[[layer_rule]]
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd|launcher|window-switcher)$"
+blur = true
+blur_ignore_alpha = 0.15
+blur_optimized = false
+blur_popups = false
+
+# ==============================================================================
+# Overview, Outputs & Workspaces
+# https://docs.noctalia.dev/umbriel/workspaces-overview/
+# https://docs.noctalia.dev/umbriel/outputs/
+[hot_corners.top_left]
+enabled = true
+delay_ms = 500
+action = "overview-open"
+
+[output.HDMI-A-1]
+direct_scanout = true
+tearing = true
+mode = "1920x1080@59.94"
+
+[workspaces]
+back_and_forth = true
+
+
