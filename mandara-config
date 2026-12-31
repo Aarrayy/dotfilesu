@@ -90,7 +90,7 @@ height = 30.0
 hidden_items = []
 hover_highlight = true
 icon_fill = "match"
-icon_scale = 1.0
+icon_scale = 1.2000000476837158
 icon_shape = "match"
 item_capsules = false
 item_inset = 3.0
@@ -103,7 +103,7 @@ left = [
 ]
 name = "Main bar"
 notch_width = 0.8199999928474426
-opacity = 0.9200000166893005
+opacity = 0.0
 over_fullscreen = false
 panel_radius = 26.0
 pill_rows = "single"
@@ -127,7 +127,7 @@ right = [
 ]
 right_click = "main-menu"
 right_click_gaps = false
-rim_intensity = 0.8199999928474426
+rim_intensity = 1.0
 rim_width = 1.0
 screen_frame = false
 scroll = "none"
@@ -136,13 +136,15 @@ shadow = true
 shadow_strength = 0.5
 show_seconds = false
 side_gap = 8.0
-text_scale = 1.0
-tint = 0.07999999821186066
+text_scale = 1.2000000476837158
+tint = 0.0
 vertical_width = 40.0
 window_gap = 0.0
 yours = [
     "clipboard",
     "privacy",
+    "weather",
+    "clock",
 ]
 
 [bars.main.auto_hide]
@@ -238,6 +240,7 @@ agenda_days = 7
 enabled = true
 hide_past = true
 honour_event_alarms = true
+my_events_color = "#e0a458"
 refresh_minutes = 30
 reminder_minutes = 10
 reminders = true
@@ -274,16 +277,18 @@ preview_lines = 3
 
 [compositor]
 autostart = true
+border_width = 2
 doctor_notify = true
 keybinds_version = 2
 manage = true
 mango_blur = true
-mango_blur_optimized = true
+mango_blur_optimized = false
 mango_sync_obj = true
-outputs = []
-tag_rules = []
 
 [compositor.hyprland]
+
+[compositor.input]
+focus_follows_mouse = true
 
 [compositor.input.cursor]
 size = 32
@@ -291,10 +296,12 @@ theme = "Bibata-Modern-Classic"
 
 [compositor.input.keyboard]
 layouts = []
+repeat_delay = 290
 
 [compositor.input.keyboard.labels]
 
 [compositor.input.mouse]
+accel_profile = "flat"
 
 [compositor.input.touchpad]
 
@@ -522,9 +529,19 @@ mods = []
 kind = "mandara"
 value = "audio mic mute"
 
+[[compositor.keybinds]]
+key = "space"
+mods = ["alt"]
+
+[compositor.keybinds.action]
+kind = "mandara"
+value = "launcher toggle"
+
 [compositor.look]
 gaps_follow_bar = false
-rounding = 20
+gaps_inner = 14
+gaps_outer = 22
+rounding = 18
 
 [compositor.look.windows]
 speed = 1.0
@@ -535,6 +552,57 @@ style = "compositor"
 [compositor.niri]
 outputs = []
 preset_column_widths = []
+
+[[compositor.outputs]]
+enabled = true
+height = 1080
+make = "Link Tech Inc"
+model = "0x0001"
+name = "HDMI-A-1"
+refresh_mhz = 59940
+scale = 1.0
+serial = "0x00031453"
+transform = "normal"
+vrr = "off"
+width = 1920
+x = 0
+y = 0
+
+[[compositor.tag_rules]]
+id = 1
+layout = "dwindle"
+
+[[compositor.tag_rules]]
+id = 2
+layout = "dwindle"
+
+[[compositor.tag_rules]]
+id = 3
+layout = "dwindle"
+
+[[compositor.tag_rules]]
+id = 4
+layout = "dwindle"
+
+[[compositor.tag_rules]]
+id = 5
+layout = "dwindle"
+
+[[compositor.tag_rules]]
+id = 6
+layout = "dwindle"
+
+[[compositor.tag_rules]]
+id = 7
+layout = "dwindle"
+
+[[compositor.tag_rules]]
+id = 8
+layout = "dwindle"
+
+[[compositor.tag_rules]]
+id = 9
+layout = "dwindle"
 
 [[compositor.window_rules]]
 app_id = '^org\.mandara\.studio$'
@@ -611,54 +679,6 @@ animate_while_covered = false
 hidden = false
 migrated = true
 version = 2
-
-[[desktop.widgets.items]]
-card = "now-playing"
-enabled = true
-id = "card-1"
-kind = "card"
-
-[desktop.widgets.items.options]
-grace_s = 8
-lyric_lines = 3
-squiggle = true
-width = 360.0
-
-[desktop.widgets.items.place]
-anchor = "top"
-depth = "behind"
-displays = []
-flip_x = false
-flip_y = false
-opacity = 1.0
-rotation = 0.0
-scale = 1.0
-x = 0.0
-y = 0.04386971890926361
-
-[[desktop.widgets.items]]
-card = "framed-bars"
-enabled = true
-id = "card-2"
-kind = "card"
-
-[desktop.widgets.items.options]
-bars = 24
-height = 150.0
-opacity = 0.8500000238418579
-width = 360.0
-
-[desktop.widgets.items.place]
-anchor = "left"
-depth = "behind"
-displays = []
-flip_x = false
-flip_y = false
-opacity = 1.0
-rotation = 0.0
-scale = 1.0
-x = 0.17895834147930145
-y = 0.0553639717400074
 
 [[desktop.widgets.items]]
 card = "wave"
@@ -747,6 +767,7 @@ margin = 12.0
 material = "liquid"
 max_apps = 0
 media_chip = false
+middle_click = "new-window"
 minimize_to_app = true
 monitors = []
 notification_badges = true
@@ -762,6 +783,8 @@ pinned = [
 ]
 pins_version = 1
 position = "bottom"
+preview_count = 4
+preview_width = 216.0
 progress_badges = true
 radius = 33.0
 recent_count = 3
@@ -784,6 +807,7 @@ tooltip_delay_ms = 0
 tooltip_style = "material"
 tooltips = true
 trash = true
+window_previews = false
 
 [dock.applications]
 enabled = true
@@ -800,12 +824,12 @@ style = "none"
 tint = "surface"
 
 [dock.motion]
-attention = "pulse"
+attention = "wiggle"
 hover = "lift"
 indicator = "fade"
 items = "fade"
 launch = "pulse"
-minimize = "pulse"
+minimize = "dip"
 reveal = "fade"
 
 [[dock.stacks]]
@@ -935,14 +959,14 @@ alacritty = true
 btop = false
 cava = false
 compositor_borders = true
-con = false
+con = true
 firefox = true
 foot = true
 fuzzel = false
-ghostty = false
+ghostty = true
 gtk4 = true
 helix = false
-kde = true
+kde = false
 kitty = true
 kvantum = true
 kvantum_apply = false
@@ -952,7 +976,7 @@ spicetify = false
 tmux = false
 version = 1
 vesktop = false
-wezterm = false
+wezterm = true
 zed = false
 zellij = false
 
@@ -965,15 +989,14 @@ enabled = [
     "official:qt",
     "official:luciole",
     "official:kcolorscheme",
-    "official:gtk4",
     "official:kitty",
-    "official:gtk3",
     "official:btop",
     "official:alacritty",
     "community:zed",
     "community:sublime-text",
     "community:chromium-based",
     "community:micro",
+    "official:mango",
 ]
 run_hooks = true
 
@@ -987,11 +1010,10 @@ run_hooks = true
 "community:zed" = "2b094babbe4aa13dd036261d66b60601d4b8075a2b81bed3b9a0460724831a80"
 "official:alacritty" = "fba5f1e221c6476187b9e47b45c05a8b2e25bfabaa66ff9f5d44c732753aca7b"
 "official:btop" = "d6af826d3cf43442065edcd6eb291283b57905b2b64339cf0294c1275fbb90dc"
-"official:gtk3" = "773d62871effae41bdcd373d5e1b52735e21c641cbdaa9536ae9d9a46a5a22cb"
-"official:gtk4" = "c19670504cf74fca2709cdc82b4e8f9ec76594984880f5f2d1d67b16b25f5f87"
 "official:kcolorscheme" = "18b7a3ad0ab7d8c584f84612a6f9b85f6f6530bce7bfe67caf4337fc90c77e84"
 "official:kitty" = "dd89ebf4a9d7d13890645f78c4fd1d04c3c06597391405b933d267c5f5f77f79"
 "official:luciole" = "fa453ea829e5d8c782b7c16ea67f94411ef064420101545cbc702abe54c19a1d"
+"official:mango" = "90d4f823bbb69b6a62fb9d3edaf18bd433fcae57d1db19a4222fa69534d3c62d"
 "official:qt" = "b69721a1c6d5bd17e90516197d939010d23485b8fbd41c365c90574b236e81f2"
 "official:umbriel" = "63a5c1f0f7d009cf80b2ac8368fbe70a6aa48cfc1354ba365878d5d2156c8bfb"
 
@@ -1085,23 +1107,23 @@ align_to_button = true
 app_actions = true
 beacon_top = 0.23999999463558197
 beacon_width = 680.0
-center_height = 660.0
-center_width = 880.0
+center_height = 640.0
+center_width = 720.0
 compact = false
-dim = 0.20000000298023224
+dim = 0.0
 grid_categories = true
-grid_columns = 8
-grid_icon_size = 56.0
-group_results = false
+grid_columns = 6
+grid_icon_size = 48.0
+group_results = true
 height = 560.0
-hints = false
+hints = true
 ignore_mouse = false
-layout = "grid"
+layout = "list"
 origin_badges = true
 position = "center"
 remember_query = false
 search_position = "top"
-style = "classic"
+style = "beacon"
 type_in_overview = false
 width = 600.0
 
@@ -1180,7 +1202,7 @@ avatar_shape = "squircle"
 background = "wallpaper"
 biometric_trigger = "off"
 blank_other_outputs = false
-blur = 10.0
+blur = 0.0
 clock_color = "gradient"
 clock_scale = 1.2999999523162842
 clock_style = "classic"
@@ -1215,7 +1237,7 @@ hidden_themes = []
 keep_components = false
 mirrored = false
 plugins_enabled = ["notes"]
-print = "273b8e51bd703716"
+print = "726173f2f30f7ac4"
 wallpaper_colors = false
 whole_desktop = true
 widgets_tracked = true
@@ -1980,21 +2002,21 @@ follow_playing = true
 ignore_players = []
 
 [motion]
-damping = 35.0
+damping = 44.79999923706055
 follow_system = false
 intensity = 1.0
-mass = 1.5
+mass = 1.0
 preset_desktop = true
 preset_windows = false
 presets_version = 1
 reduce_motion = false
-speed = 0.8999999761581421
-stiffness = 280.0
+speed = 1.0
+stiffness = 460.0
 
 [motion.choreography]
-entrance = "drift"
-parallax = 0.800000011920929
-stagger = 0.20000000298023224
+entrance = "anchor"
+parallax = 0.0
+stagger = 0.0
 stretch = 0.0
 
 [motion.surfaces]
@@ -2045,7 +2067,7 @@ keep_dismissed = false
 markup = true
 max_visible = 4
 min_urgency = "low"
-opacity = 0.800000011920929
+opacity = 0.30000001192092896
 over_fullscreen = false
 pause_on_hover = true
 position = "top-right"
@@ -2069,7 +2091,7 @@ hide_plasma = false
 hold_ms = 1500
 offset_x = 0.0
 offset_y = 0.0
-opacity = 0.7200000286102295
+opacity = 0.30000001192092896
 scale = 1.0
 show_value = true
 
@@ -2091,7 +2113,7 @@ volume = true
 [panels]
 anchor = "pill"
 animation = "morph"
-blur_intensity = 22.0
+blur_intensity = 26.0
 floating = []
 gap = 8.0
 leave_delay_ms = 320
@@ -2127,10 +2149,14 @@ enabled = [
     "wallpaper-generator",
     "clipboard",
     "privacy",
+    "weather",
+    "clock",
 ]
 
 [plugins.settings.screenshot]
+notify = true
 ocr_language = "latin"
+sound = true
 
 [plugins.settings.wallpaper-generator]
 size = "1080p"
@@ -2375,7 +2401,7 @@ charger = true
 complete = true
 desktop_sync = true
 devices = true
-enabled = false
+enabled = true
 lock = true
 login = true
 mute_while_media = true
@@ -2386,14 +2412,14 @@ quiet_in_dnd = true
 screenshot = true
 theme = "Materia"
 trash = true
-volume = 0.6000000238418579
+volume = 1.0
 volume_change = true
 
 [sounds.files]
 
 [style]
 backdrop_dim = 0.0
-borders = true
+borders = false
 button_design = "glass"
 card_style = "raised"
 chip_design = "classic"
@@ -2457,7 +2483,7 @@ variant = "vibrant"
 [typography]
 arabic_font = "Alexandria"
 bar_font = ""
-display_font = "Inter Display"
+display_font = "Inter"
 fallback_fonts = []
 lock_clock_font = ""
 lock_font = ""
@@ -2465,14 +2491,14 @@ mono_font = "CaskaydiaCove Nerd Font Mono"
 panels_font = ""
 scale = 1.0499999523162842
 studio_font = ""
-ui_font = "Inter Display"
+ui_font = "Inter"
 weight = 600
 widgets_font = ""
 
 [typography.sync]
-browsers = true
+browsers = false
 enabled = true
-fontconfig = true
+fontconfig = false
 gtk = true
 kde = true
 qt = true
@@ -2511,7 +2537,7 @@ share_with_login = true
 show_date = true
 show_weather = true
 still_on_niri = false
-transition = "fade"
+transition = "dissolve"
 transition_origin = "center"
 wallhaven_query = ""
 wallhaven_sorting = "toplist"
